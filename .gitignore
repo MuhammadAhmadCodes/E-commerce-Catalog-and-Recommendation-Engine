@@ -1,0 +1,7 @@
+shop
+shop.exe
+*.o
+products.txt
+carts.txt
+pending_orders.txt
+orders.txt
