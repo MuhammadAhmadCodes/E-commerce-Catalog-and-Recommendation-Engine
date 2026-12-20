@@ -1,5 +1,5 @@
-#include "Store.h"
-#include "ds/MaxHeap.h"
+#include "../include/Store.h"
+#include "../include/ds/MaxHeap.h"
 
 Customer* Store::getOrCreateCustomer(int customerId) {
     Customer** found = customers.find(customerId);

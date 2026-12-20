@@ -1,6 +1,6 @@
-#include "Store.h"
+#include "../include/Store.h"
 #include <fstream>
-#include "Console.h"
+#include "../include/Console.h"
 
 static const char* PRODUCTS_FILE = "products.txt";
 static const char* CARTS_FILE = "carts.txt";

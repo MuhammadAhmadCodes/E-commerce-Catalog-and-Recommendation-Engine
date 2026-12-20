@@ -1,6 +1,6 @@
 #include <iostream>
-#include "Console.h"
-#include "Store.h"
+#include "../include/Console.h"
+#include "../include/Store.h"
 
 using console::padLeft;
 using console::padRight;

@@ -1,7 +1,7 @@
-#include "Store.h"
+#include "../include/Store.h"
 #include <cstdlib>
 #include <ctime>
-#include "Console.h"
+#include "../include/Console.h"
 
 static const int CATEGORY_COUNT = 10;
 static const int BUNDLE_SIZE = 5;

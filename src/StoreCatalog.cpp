@@ -1,4 +1,4 @@
-#include "Store.h"
+#include "../include/Store.h"
 #include <iostream>
 
 Store::~Store() {
