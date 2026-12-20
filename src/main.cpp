@@ -1,3 +1,9 @@
+// main.cpp
+// Console user interface for the E-commerce Catalog and Recommendation Engine.
+// Every screen only reads input, calls the Store class and prints the result.
+// Usage: ./shop            uses the data files in the current folder
+//        ./shop data       uses the data files in the folder named "data"
+
 #include <iostream>
 #include "../include/Console.h"
 #include "../include/Store.h"
@@ -8,9 +14,13 @@ using console::padRight;
 static const int PAGE_SIZE = 20;
 static const int ORDER_PAGE_SIZE = 4;
 static const int TOP_COUNT = 5;
+static const int DEFAULT_PRODUCTS = 1000;
+static const int DEFAULT_ORDERS = 2000;
+static const int DEFAULT_PENDING = 25;
 
+// Saves all data to the files. Called after every change so nothing is lost.
 static void saveNow(Store& store) {
-    if (!store.save()) std::cout << "  WARNING: could not save data files in this folder.\n";
+    if (!store.save()) std::cout << "  WARNING: could not save data files (check the folder).\n";
 }
 
 static void printProductHeader() {
@@ -42,6 +52,7 @@ static bool askCustomerId(int& id) {
     return console::readInt("  Customer ID: ", 1, MAX_CUSTOMER_ID, id);
 }
 
+// Shows long lists one page at a time. allow() returns false once the user stops.
 struct Pager {
     int pageSize = PAGE_SIZE;
     int shown = 0;
@@ -62,6 +73,7 @@ struct Pager {
     }
 };
 
+// Asks for every field of a new product and rejects duplicate IDs and SKUs.
 static void addProductScreen(Store& store) {
     Product product;
     if (!askProductId(product.id)) return;
@@ -84,6 +96,7 @@ static void addProductScreen(Store& store) {
     std::cout << "  Product added.\n";
 }
 
+// Price range filter. It uses the range search on the price AVL tree.
 static void priceFilterScreen(Store& store) {
     int low = 0;
     int high = 0;
@@ -105,6 +118,7 @@ static void priceFilterScreen(Store& store) {
     });
 }
 
+// Lists products whose IDs lie between two values, using range search on the ID tree.
 static void listByIdScreen(Store& store) {
     int low = 0;
     int high = 0;
@@ -172,12 +186,14 @@ static void productMenu(Store& store) {
     }
 }
 
+// Table of product lines used by both the cart view and the order view.
 static void printLineHeader() {
     std::cout << "  " << padRight("ID", 10) << padRight("SKU", 15) << padRight("Name", 28)
               << padRight("Category", 13) << padLeft("Qty", 5) << padLeft("Price", 9)
               << padLeft("Subtotal", 11) << "\n  " << std::string(91, '-') << "\n";
 }
 
+// Prints one product line and returns its subtotal (price x quantity).
 static long long printLine(const Product& p, int quantity) {
     long long subtotal = static_cast<long long>(p.price) * quantity;
     std::cout << "  " << padRight(std::to_string(p.id), 10) << padRight(p.sku, 15)
@@ -316,6 +332,8 @@ static void orderMenu(Store& store) {
     }
 }
 
+// Top 5 recommendations: the Store pushes every neighbour of the product into a
+// max-heap and pops the five with the highest "bought together" count.
 static void recommendationScreen(Store& store) {
     int id = 0;
     if (!askProductId(id)) return;
@@ -349,26 +367,101 @@ static void recommendationScreen(Store& store) {
     }
 }
 
-static void generateScreen(Store& store) {
-    if (store.productCount() > 0 &&
-        !console::confirm("  This REPLACES all current data. Continue?")) {
-        return;
-    }
-    store.generateDataset(1000, 2000, 25);
+// Replaces all data with a freshly generated dataset and saves it.
+static void generateAndSave(Store& store, int products, int orders, int pending) {
+    std::cout << "  Generating, please wait...\n";
+    store.generateDataset(products, orders, pending);
     saveNow(store);
-    std::cout << "  Generated 1000 products, 2000 processed orders and 25 pending orders.\n";
+    std::cout << "  Generated " << store.productCount() << " products, " << store.processedCount()
+              << " processed orders and " << store.pendingCount() << " pending orders.\n";
 }
 
-int main() {
+static void generateScreen(Store& store) {
+    int products = 0;
+    int orders = 0;
+    int pending = 0;
+    std::cout << "  (Press Enter at any question to cancel.)\n";
+    if (!console::readInt("  Number of products (10 to 100000): ", 10, 100000, products)) return;
+    if (!console::readInt("  Number of processed orders (0 to 100000): ", 0, 100000, orders)) return;
+    if (!console::readInt("  Number of pending orders (0 to 5000): ", 0, 5000, pending)) return;
+    if (store.productCount() > 0 && !console::confirm("  This REPLACES all current data. Continue?")) {
+        return;
+    }
+    generateAndSave(store, products, orders, pending);
+}
+
+static void printResult(const char* what, const ImportResult& result, const std::string& path) {
+    if (!result.opened) {
+        std::cout << "  Cannot open the file \"" << path << "\".\n";
+        return;
+    }
+    std::cout << "  " << what << ": " << result.loaded << " loaded, " << result.skipped
+              << " skipped (damaged, duplicate or unknown product).\n";
+}
+
+static void formatHelp() {
+    std::cout << "\n  Accepted file formats (one record per line, '|' or ',' as separator):\n"
+                 "    products : id|sku|name|category|price\n"
+                 "    orders   : orderId|customerId|productId:quantity|productId:quantity|...\n"
+                 "               (\"productId\" alone means quantity 1)\n"
+                 "  Import the products file first, because orders refer to products.\n"
+                 "  Lines that are damaged, duplicated or refer to unknown products are skipped.\n";
+}
+
+// Lets the evaluator use a different dataset: generate any size, or import files.
+static void datasetMenu(Store& store) {
+    while (!console::inputClosed()) {
+        std::cout << "\n--- Dataset ---\n"
+                     "  1. Generate a test dataset (choose the size)\n"
+                     "  2. Import products from a file\n"
+                     "  3. Import orders from a file (processed orders, builds the graph)\n"
+                     "  4. Import orders from a file (pending queue)\n"
+                     "  5. Show accepted file formats\n"
+                     "  0. Back\n";
+        std::string choice;
+        if (!console::readLine("Choice: ", choice) || choice == "0") return;
+
+        std::string path;
+        if (choice == "1") {
+            generateScreen(store);
+        } else if (choice == "2" || choice == "3" || choice == "4") {
+            if (!console::readText("  File path: ", 200, path)) continue;
+            if (choice == "2") {
+                printResult("Products", store.importProducts(path), path);
+            } else {
+                printResult("Orders", store.importOrders(path, choice == "4"), path);
+            }
+            saveNow(store);
+        } else if (choice == "5") {
+            formatHelp();
+        } else {
+            std::cout << "  Invalid choice.\n";
+        }
+    }
+}
+
+int main(int argc, char** argv) {
     Store store;
+
+    // An optional argument names the folder that holds the data files.
+    if (argc > 1) {
+        std::string folder = argv[1];
+        char last = folder.empty() ? '/' : folder[folder.size() - 1];
+        if (last != '/' && last != '\\') folder += '/';
+        store.setDataFolder(folder);
+    }
+
     int skipped = store.load();
 
     std::cout << "=== E-commerce Catalog and Recommendation Engine ===\n";
+    std::cout << "Data folder: "
+              << (store.getDataFolder().empty() ? "(current folder)" : store.getDataFolder())
+              << "\n";
     std::cout << "Loaded " << store.productCount() << " products and " << store.processedCount()
               << " processed orders.\n";
     if (skipped > 0) std::cout << "Skipped " << skipped << " damaged line(s) in data files.\n";
     if (store.productCount() == 0 && console::confirm("No data found. Generate test dataset?")) {
-        generateScreen(store);
+        generateAndSave(store, DEFAULT_PRODUCTS, DEFAULT_ORDERS, DEFAULT_PENDING);
     }
 
     while (!console::inputClosed()) {
@@ -378,7 +471,7 @@ int main() {
                      "  3. Orders\n"
                      "  4. Top 5 recommendations\n"
                      "  5. Statistics\n"
-                     "  6. Generate test dataset\n"
+                     "  6. Dataset (generate or import)\n"
                      "  0. Save and exit\n";
         std::string choice;
         if (!console::readLine("Choice: ", choice) || choice == "0") break;
@@ -388,7 +481,7 @@ int main() {
         else if (choice == "3") orderMenu(store);
         else if (choice == "4") recommendationScreen(store);
         else if (choice == "5") store.printStatistics();
-        else if (choice == "6") generateScreen(store);
+        else if (choice == "6") datasetMenu(store);
         else std::cout << "  Invalid choice.\n";
     }
 

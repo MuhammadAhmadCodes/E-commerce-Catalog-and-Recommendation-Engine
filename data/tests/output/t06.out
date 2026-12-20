@@ -1,0 +1,46 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 1000 products and 2000 processed orders.
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID:   Invalid. Enter a whole number from 1 to 999999999 (or press Enter to cancel).
+  Product ID:   Invalid. Enter a whole number from 1 to 999999999 (or press Enter to cancel).
+  Product ID:   Invalid. Enter a whole number from 1 to 999999999 (or press Enter to cancel).
+  Product ID:   Empty input, cancelled.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice: 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

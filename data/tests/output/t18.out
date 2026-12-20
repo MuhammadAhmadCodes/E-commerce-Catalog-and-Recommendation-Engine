@@ -1,0 +1,34 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 1000 products and 2000 processed orders.
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+  Products                : 1000
+  AVL height (by ID)      : 10
+  AVL height (by price)   : 12
+  Hash buckets            : 1631
+  Hash load factor        : 61%
+  Longest hash chain      : 3
+  Customers with carts    : 0
+  Pending orders (queue)  : 25
+  Processed orders        : 2000
+  Graph vertices          : 1000
+  Graph edges             : 3606
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

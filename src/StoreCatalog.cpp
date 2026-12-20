@@ -1,10 +1,16 @@
+// StoreCatalog.cpp
+// Product catalog operations. One Product object is shared by the ID tree, the price tree and
+// the SKU hash table, so adding or removing a product must update all three.
+
 #include "../include/Store.h"
 #include <iostream>
 
+// The destructor frees every product, customer and order.
 Store::~Store() {
     clear();
 }
 
+// Deletes all data. The Product and Customer objects are owned by the trees that point to them.
 void Store::clear() {
     productsById.forEach([](int, Product*& product) { delete product; });
     productsById.clear();
@@ -18,6 +24,7 @@ void Store::clear() {
     nextOrderId = 1;
 }
 
+// Rejects duplicate IDs and duplicate SKUs, then inserts into the ID tree, price tree and hash table.
 bool Store::addProduct(const Product& product) {
     if (productsById.find(product.id) != nullptr) return false;
     if (productsBySku.find(product.sku) != nullptr) return false;
@@ -28,6 +35,7 @@ bool Store::addProduct(const Product& product) {
     return true;
 }
 
+// Removes a product everywhere: both trees, the hash table, the graph, every cart and every order.
 bool Store::removeProduct(int id) {
     Product** found = productsById.find(id);
     if (found == nullptr) return false;
@@ -46,6 +54,7 @@ bool Store::removeProduct(int id) {
     return true;
 }
 
+// The price tree is keyed by price, so the old key is removed and a new key is inserted.
 bool Store::updatePrice(int id, int price) {
     Product** found = productsById.find(id);
     if (found == nullptr) return false;
@@ -56,16 +65,19 @@ bool Store::updatePrice(int id, int price) {
     return true;
 }
 
+// O(log n) search in the ID tree.
 const Product* Store::findById(int id) {
     Product** found = productsById.find(id);
     return found == nullptr ? nullptr : *found;
 }
 
+// O(1) average lookup in the hash table.
 const Product* Store::findBySku(const std::string& sku) {
     Product** found = productsBySku.find(sku);
     return found == nullptr ? nullptr : *found;
 }
 
+// Prints sizes and balance information for every structure.
 void Store::printStatistics() {
     int percent = productsBySku.size() * 100 / productsBySku.bucketCount();
     int activeCarts = 0;

@@ -1,7 +1,10 @@
 shop
 shop.exe
+generate_dataset
 *.o
-products.txt
-carts.txt
-pending_orders.txt
-orders.txt
+build/
+*.rar
+/products.txt
+/carts.txt
+/pending_orders.txt
+/orders.txt

@@ -1,0 +1,66 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 1000 products and 2000 processed orders.
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1002       ELE-1002        Apex Soundbar 2               Electronics        47300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice: 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice:   Product ID: 
+  Frequently bought together with: Pak Television 1 (ID 1001, SKU ELE-1001, Electronics)
+
+  #   ID        SKU            Name                        Category         Price  Bought together
+  ------------------------------------------------------------------------------------------------
+  1   1004      ELE-1004       Pak HDMI Cable 4            Electronics      46300        8 time(s)
+  2   1003      ELE-1003       Pak Remote 3                Electronics      43900        6 time(s)
+  3   1005      ELE-1005       Zenith Wall Mount 5         Electronics       3900        5 time(s)
+  4   1246      GRO-1246       Apex Rice 246               Grocery          28900        1 time(s)
+  5   1375      BOO-1375       Orbit Bookmark 375          Books            35800        1 time(s)
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

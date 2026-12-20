@@ -1,0 +1,45 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 1000 products and 2000 processed orders.
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice:   Customer ID: 
+--- Cart of customer 77 ---
+  1. Add item
+  2. View cart
+  3. Remove item
+  4. Checkout (send to order queue)
+  0. Back
+Choice:   Product ID:   Quantity:   Added.
+
+--- Cart of customer 77 ---
+  1. Add item
+  2. View cart
+  3. Remove item
+  4. Checkout (send to order queue)
+  0. Back
+Choice:   Order #2026 added to the queue.
+
+--- Cart of customer 77 ---
+  1. Add item
+  2. View cart
+  3. Remove item
+  4. Checkout (send to order queue)
+  0. Back
+Choice: 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

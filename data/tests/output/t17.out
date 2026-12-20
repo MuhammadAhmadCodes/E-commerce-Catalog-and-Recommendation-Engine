@@ -1,0 +1,69 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 0 products and 0 processed orders.
+No data found. Generate test dataset? (y/n): 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+--- Dataset ---
+  1. Generate a test dataset (choose the size)
+  2. Import products from a file
+  3. Import orders from a file (processed orders, builds the graph)
+  4. Import orders from a file (pending queue)
+  5. Show accepted file formats
+  0. Back
+Choice:   File path:   Products: 60 loaded, 3 skipped (damaged, duplicate or unknown product).
+
+--- Dataset ---
+  1. Generate a test dataset (choose the size)
+  2. Import products from a file
+  3. Import orders from a file (processed orders, builds the graph)
+  4. Import orders from a file (pending queue)
+  5. Show accepted file formats
+  0. Back
+Choice:   File path:   Orders: 120 loaded, 2 skipped (damaged, duplicate or unknown product).
+
+--- Dataset ---
+  1. Generate a test dataset (choose the size)
+  2. Import products from a file
+  3. Import orders from a file (processed orders, builds the graph)
+  4. Import orders from a file (pending queue)
+  5. Show accepted file formats
+  0. Back
+Choice: 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+  Products                : 60
+  AVL height (by ID)      : 6
+  AVL height (by price)   : 7
+  Hash buckets            : 101
+  Hash load factor        : 59%
+  Longest hash chain      : 2
+  Customers with carts    : 0
+  Pending orders (queue)  : 0
+  Processed orders        : 120
+  Graph vertices          : 60
+  Graph edges             : 505
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

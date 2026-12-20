@@ -1,8 +1,12 @@
+// Console.cpp
+// Implementation of the input validation helpers declared in Console.h.
+
 #include "../include/Console.h"
 #include <iostream>
 
 namespace console {
 
+// Set when getline fails, which means the input has ended.
 static bool closed = false;
 
 bool inputClosed() {
@@ -23,6 +27,8 @@ std::string toUpper(std::string text) {
     return text;
 }
 
+// Accepts only digits (no sign, no spaces, no letters) and rejects values that do not fit in an int.
+// The value is accumulated in a long long so it cannot overflow before the check.
 bool parseInt(const std::string& text, int& out) {
     if (text.empty() || text.size() > 10) return false;
     long long value = 0;
@@ -57,6 +63,7 @@ bool readLine(const std::string& prompt, std::string& out) {
     return true;
 }
 
+// Keeps asking until the input is a valid number in range. Empty input cancels.
 bool readInt(const std::string& prompt, int minimum, int maximum, int& out) {
     std::string line;
     while (readLine(prompt, line)) {
@@ -75,6 +82,7 @@ bool readInt(const std::string& prompt, int minimum, int maximum, int& out) {
     return false;
 }
 
+// Rejects empty text, text that is too long, control characters and the '|' separator.
 bool readText(const std::string& prompt, int maxLength, std::string& out) {
     std::string line;
     while (readLine(prompt, line)) {

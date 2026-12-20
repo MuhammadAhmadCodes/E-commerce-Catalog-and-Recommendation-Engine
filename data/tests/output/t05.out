@@ -1,0 +1,66 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 1000 products and 2000 processed orders.
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Minimum price:   Maximum price:   96 product(s) found.
+
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1125       BOO-1125        Alpha Bookmark 125            Books                200
+  1239       BEA-1239        Zenith Shampoo 239            Beauty               200
+  1349       GRO-1349        Prime Sugar 349               Grocery              300
+  1438       BEA-1438        Zenith Sunscreen 438          Beauty               300
+  1444       TOY-1444        Prime Doll 444                Toys                 300
+  1968       KIT-1968        Alpha Blender 968             Kitchen              300
+  1580       CLO-1580        Prime Belt 580                Clothing             400
+  1765       COM-1765        Apex USB Drive 765            Computers            400
+  1032       SPO-1032        Apex Ball 32                  Sports               500
+  1900       GRO-1900        Apex Spices 900               Grocery              500
+  1178       CLO-1178        Pak Jacket 178                Clothing             600
+  1408       MOB-1408        Metro Charger 408             Mobile               600
+  1516       KIT-1516        Metro Kettle 516              Kitchen              600
+  1151       ELE-1151        Nova Television 151           Electronics          700
+  1186       BEA-1186        Pak Face Wash 186             Beauty               800
+  1410       MOB-1410        Alpha Screen Guard 410        Mobile               800
+  1456       MOB-1456        Pak Phone 456                 Mobile               800
+  1470       KIT-1470        Metro Pan 470                 Kitchen             1000
+  1675       BOO-1675        Zenith Bookmark 675           Books               1000
+  1864       COM-1864        Metro Laptop Bag 864          Computers           1000
+  Enter = next page, q = stop: 
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice: 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

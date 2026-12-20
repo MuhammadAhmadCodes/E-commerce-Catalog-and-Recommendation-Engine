@@ -1,5 +1,11 @@
+// LinkedList.h
+// Singly linked list template. Used for customer carts, the processed order history
+// and the adjacency lists of the graph. Built from scratch with new and delete.
+
 #pragma once
 
+// Each node holds one value and a pointer to the next node.
+// head and tail are both kept so that appending takes O(1).
 template <typename T>
 class SinglyLinkedList {
     struct Node {
@@ -15,8 +21,10 @@ public:
     SinglyLinkedList() = default;
     SinglyLinkedList(const SinglyLinkedList&) = delete;
     SinglyLinkedList& operator=(const SinglyLinkedList&) = delete;
+    // The destructor frees every node, so the list never leaks memory.
     ~SinglyLinkedList() { clear(); }
 
+    // Appends a value at the tail. O(1).
     void pushBack(const T& value) {
         Node* node = new Node{value, nullptr};
         if (tail == nullptr) {
@@ -28,6 +36,7 @@ public:
         count++;
     }
 
+    // Returns a pointer to the first element for which matches() is true, or nullptr. O(n).
     template <typename Predicate>
     T* findIf(Predicate matches) {
         for (Node* node = head; node != nullptr; node = node->next) {
@@ -36,6 +45,8 @@ public:
         return nullptr;
     }
 
+    // Deletes every element for which matches() is true and returns how many were removed.
+    // Handles removing the head, the tail and the only node. O(n).
     template <typename Predicate>
     int removeIf(Predicate matches) {
         int removed = 0;
@@ -58,11 +69,13 @@ public:
         return removed;
     }
 
+    // Calls visit() on each element from head to tail.
     template <typename Function>
     void forEach(Function visit) const {
         for (Node* node = head; node != nullptr; node = node->next) visit(node->data);
     }
 
+    // Deletes every node and resets the list to empty.
     void clear() {
         while (head != nullptr) {
             Node* next = head->next;

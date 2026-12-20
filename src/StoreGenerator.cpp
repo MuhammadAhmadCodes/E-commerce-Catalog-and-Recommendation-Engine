@@ -1,20 +1,28 @@
+// StoreGenerator.cpp
+// Generates a test dataset with the program itself (no hand-typed records).
+// Products come in bundles of 5 related items (for example phone, case, charger, earbuds and
+// screen guard). Most orders pick items from one bundle, so the graph gets realistic strong edges.
+
 #include "../include/Store.h"
 #include <cstdlib>
 #include <ctime>
 #include "../include/Console.h"
 
 static const int CATEGORY_COUNT = 10;
+// Number of related products in one bundle.
 static const int BUNDLE_SIZE = 5;
 static const int POPULAR_BUNDLES = 40;
 static const int CUSTOMER_POOL = 200;
 static const int FIRST_PRODUCT_ID = 1001;
 
+// Random integer in [low, high], built from two rand() calls so large ranges work.
 static int randomBetween(int low, int high) {
     unsigned long long value = static_cast<unsigned long long>(std::rand());
     value = value * (static_cast<unsigned long long>(RAND_MAX) + 1) + std::rand();
     return low + static_cast<int>(value % (high - low + 1));
 }
 
+// Random order of 2 to 4 distinct products, 60% from one of the popular bundles.
 static Order randomOrder(int orderId, int productTotal) {
     Order order;
     order.id = orderId;
@@ -41,6 +49,7 @@ static Order randomOrder(int orderId, int productTotal) {
     return order;
 }
 
+// An order that contains a whole bundle, so every product gets at least one edge.
 static Order bundleOrder(int orderId, int bundle) {
     Order order;
     order.id = orderId;
@@ -52,6 +61,8 @@ static Order bundleOrder(int orderId, int bundle) {
     return order;
 }
 
+// Replaces all data with generated data: products, processed orders (which build the graph)
+// and pending orders (which fill the queue).
 void Store::generateDataset(int productTotal, int orderTotal, int pendingTotal) {
     static const std::string categories[CATEGORY_COUNT] = {
         "Electronics", "Mobile", "Computers", "Kitchen", "Books",
@@ -69,6 +80,10 @@ void Store::generateDataset(int productTotal, int orderTotal, int pendingTotal) 
         {"Rice", "Cooking Oil", "Tea", "Sugar", "Spices"}};
     static const std::string brands[8] = {"Alpha", "Nova",  "Orbit", "Prime",
                                           "Zenith", "Apex", "Metro", "Pak"};
+
+    if (productTotal < 10) productTotal = 10;
+    if (orderTotal < 0) orderTotal = 0;
+    if (pendingTotal < 0) pendingTotal = 0;
 
     clear();
     std::srand(static_cast<unsigned int>(std::time(nullptr)));

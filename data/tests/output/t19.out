@@ -1,0 +1,4553 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 1000 products and 2000 processed orders.
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1001       ELE-1001        Pak Television 1              Electronics         1800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1002       ELE-1002        Apex Soundbar 2               Electronics        47300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1003       ELE-1003        Pak Remote 3                  Electronics        43900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1004       ELE-1004        Pak HDMI Cable 4              Electronics        46300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1005       ELE-1005        Zenith Wall Mount 5           Electronics         3900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1006       MOB-1006        Zenith Phone 6                Mobile             45700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1007       MOB-1007        Alpha Phone Case 7            Mobile             44900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1008       MOB-1008        Nova Charger 8                Mobile             43000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1009       MOB-1009        Metro Earbuds 9               Mobile             18200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1010       MOB-1010        Zenith Screen Guard 10        Mobile             19800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1011       COM-1011        Metro Laptop 11               Computers          32000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1012       COM-1012        Pak Mouse 12                  Computers          27500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1013       COM-1013        Pak Keyboard 13               Computers          16300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1014       COM-1014        Metro Laptop Bag 14           Computers          29000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1015       COM-1015        Nova USB Drive 15             Computers          47900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1016       KIT-1016        Nova Kettle 16                Kitchen            36900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1017       KIT-1017        Zenith Toaster 17             Kitchen             3900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1018       KIT-1018        Alpha Blender 18              Kitchen            28300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1019       KIT-1019        Zenith Knife Set 19           Kitchen            44400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1020       KIT-1020        Alpha Pan 20                  Kitchen             2500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1021       BOO-1021        Zenith Novel 21               Books               1200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1022       BOO-1022        Pak Notebook 22               Books               5000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1023       BOO-1023        Prime Dictionary 23           Books               9300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1024       BOO-1024        Apex Pen Set 24               Books              18800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1025       BOO-1025        Prime Bookmark 25             Books              28700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1026       CLO-1026        Zenith Shirt 26               Clothing           35000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1027       CLO-1027        Zenith Jeans 27               Clothing           46400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1028       CLO-1028        Metro Jacket 28               Clothing           23600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1029       CLO-1029        Prime Socks 29                Clothing            5600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1030       CLO-1030        Metro Belt 30                 Clothing           31900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1031       SPO-1031        Nova Cricket Bat 31           Sports             47700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1032       SPO-1032        Apex Ball 32                  Sports               500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1033       SPO-1033        Nova Gloves 33                Sports              9100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1034       SPO-1034        Zenith Pads 34                Sports             39800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1035       SPO-1035        Prime Kit Bag 35              Sports             46200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1036       BEA-1036        Alpha Face Wash 36            Beauty             10600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1037       BEA-1037        Nova Lotion 37                Beauty             33000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1038       BEA-1038        Apex Sunscreen 38             Beauty             38300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1039       BEA-1039        Alpha Shampoo 39              Beauty             27400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1040       BEA-1040        Alpha Comb 40                 Beauty             30700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1041       TOY-1041        Prime Puzzle 41               Toys               26800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1042       TOY-1042        Metro Toy Car 42              Toys               21500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1043       TOY-1043        Nova Blocks 43                Toys               19800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1044       TOY-1044        Pak Doll 44                   Toys               43800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1045       TOY-1045        Pak Board Game 45             Toys                6100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1046       GRO-1046        Orbit Rice 46                 Grocery            16000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1047       GRO-1047        Metro Cooking Oil 47          Grocery             1600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1048       GRO-1048        Nova Tea 48                   Grocery            46000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1049       GRO-1049        Apex Sugar 49                 Grocery            12300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1050       GRO-1050        Zenith Spices 50              Grocery            32800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1051       ELE-1051        Pak Television 51             Electronics        21600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1052       ELE-1052        Apex Soundbar 52              Electronics        45500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1053       ELE-1053        Zenith Remote 53              Electronics        27600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1054       ELE-1054        Apex HDMI Cable 54            Electronics        19800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1055       ELE-1055        Alpha Wall Mount 55           Electronics        45600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1056       MOB-1056        Apex Phone 56                 Mobile              5100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1057       MOB-1057        Alpha Phone Case 57           Mobile             22100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1058       MOB-1058        Orbit Charger 58              Mobile             15200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1059       MOB-1059        Pak Earbuds 59                Mobile             44700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1060       MOB-1060        Prime Screen Guard 60         Mobile              6100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1061       COM-1061        Zenith Laptop 61              Computers          14400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1062       COM-1062        Orbit Mouse 62                Computers          38300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1063       COM-1063        Pak Keyboard 63               Computers          35500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1064       COM-1064        Pak Laptop Bag 64             Computers           2500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1065       COM-1065        Alpha USB Drive 65            Computers          18600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1066       KIT-1066        Zenith Kettle 66              Kitchen            49600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1067       KIT-1067        Alpha Toaster 67              Kitchen            30200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1068       KIT-1068        Zenith Blender 68             Kitchen            19100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1069       KIT-1069        Nova Knife Set 69             Kitchen            28700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1070       KIT-1070        Alpha Pan 70                  Kitchen            24700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1071       BOO-1071        Apex Novel 71                 Books              15400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1072       BOO-1072        Orbit Notebook 72             Books              35200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1073       BOO-1073        Metro Dictionary 73           Books              23700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1074       BOO-1074        Nova Pen Set 74               Books              40100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1075       BOO-1075        Alpha Bookmark 75             Books              44400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1076       CLO-1076        Alpha Shirt 76                Clothing            6200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1077       CLO-1077        Orbit Jeans 77                Clothing            4600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1078       CLO-1078        Pak Jacket 78                 Clothing           21000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1079       CLO-1079        Metro Socks 79                Clothing           14200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1080       CLO-1080        Orbit Belt 80                 Clothing           32900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1081       SPO-1081        Pak Cricket Bat 81            Sports             38200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1082       SPO-1082        Apex Ball 82                  Sports             22900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1083       SPO-1083        Orbit Gloves 83               Sports              6000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1084       SPO-1084        Alpha Pads 84                 Sports             41600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1085       SPO-1085        Nova Kit Bag 85               Sports             15400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1086       BEA-1086        Pak Face Wash 86              Beauty             32000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1087       BEA-1087        Alpha Lotion 87               Beauty             43400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1088       BEA-1088        Prime Sunscreen 88            Beauty              9400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1089       BEA-1089        Apex Shampoo 89               Beauty             41200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1090       BEA-1090        Orbit Comb 90                 Beauty              4600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1091       TOY-1091        Prime Puzzle 91               Toys                6800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1092       TOY-1092        Orbit Toy Car 92              Toys               42200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1093       TOY-1093        Alpha Blocks 93               Toys               44300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1094       TOY-1094        Prime Doll 94                 Toys               37700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1095       TOY-1095        Pak Board Game 95             Toys               17800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1096       GRO-1096        Pak Rice 96                   Grocery             8000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1097       GRO-1097        Nova Cooking Oil 97           Grocery            35600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1098       GRO-1098        Prime Tea 98                  Grocery            29800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1099       GRO-1099        Alpha Sugar 99                Grocery             9200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1100       GRO-1100        Apex Spices 100               Grocery            13400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1101       ELE-1101        Orbit Television 101          Electronics        18300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1102       ELE-1102        Prime Soundbar 102            Electronics        27200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1103       ELE-1103        Pak Remote 103                Electronics        21100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1104       ELE-1104        Alpha HDMI Cable 104          Electronics        39100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1105       ELE-1105        Nova Wall Mount 105           Electronics        33700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1106       MOB-1106        Pak Phone 106                 Mobile             31600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1107       MOB-1107        Metro Phone Case 107          Mobile             36700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1108       MOB-1108        Prime Charger 108             Mobile             11200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1109       MOB-1109        Orbit Earbuds 109             Mobile              2500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1110       MOB-1110        Alpha Screen Guard 110        Mobile             28100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1111       COM-1111        Prime Laptop 111              Computers          36700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1112       COM-1112        Apex Mouse 112                Computers          34700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1113       COM-1113        Orbit Keyboard 113            Computers           9200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1114       COM-1114        Pak Laptop Bag 114            Computers          49700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1115       COM-1115        Orbit USB Drive 115           Computers          25500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1116       KIT-1116        Prime Kettle 116              Kitchen            18800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1117       KIT-1117        Alpha Toaster 117             Kitchen            27600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1118       KIT-1118        Orbit Blender 118             Kitchen            43500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1119       KIT-1119        Apex Knife Set 119            Kitchen            18700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1120       KIT-1120        Pak Pan 120                   Kitchen            45700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1121       BOO-1121        Pak Novel 121                 Books              46000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1122       BOO-1122        Alpha Notebook 122            Books              39800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1123       BOO-1123        Alpha Dictionary 123          Books              39100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1124       BOO-1124        Pak Pen Set 124               Books              22700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1125       BOO-1125        Alpha Bookmark 125            Books                200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1126       CLO-1126        Apex Shirt 126                Clothing           35200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1127       CLO-1127        Metro Jeans 127               Clothing           35300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1128       CLO-1128        Apex Jacket 128               Clothing            5400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1129       CLO-1129        Pak Socks 129                 Clothing           26500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1130       CLO-1130        Pak Belt 130                  Clothing           13800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1131       SPO-1131        Metro Cricket Bat 131         Sports             24800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1132       SPO-1132        Prime Ball 132                Sports             26800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1133       SPO-1133        Nova Gloves 133               Sports             39300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1134       SPO-1134        Apex Pads 134                 Sports              1900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1135       SPO-1135        Apex Kit Bag 135              Sports             38200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1136       BEA-1136        Orbit Face Wash 136           Beauty             36400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1137       BEA-1137        Alpha Lotion 137              Beauty             46900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1138       BEA-1138        Zenith Sunscreen 138          Beauty             47100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1139       BEA-1139        Nova Shampoo 139              Beauty              1800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1140       BEA-1140        Pak Comb 140                  Beauty             38800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1141       TOY-1141        Orbit Puzzle 141              Toys               30500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1142       TOY-1142        Prime Toy Car 142             Toys               46000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1143       TOY-1143        Apex Blocks 143               Toys               37200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1144       TOY-1144        Alpha Doll 144                Toys               14700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1145       TOY-1145        Alpha Board Game 145          Toys               16900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1146       GRO-1146        Nova Rice 146                 Grocery            39300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1147       GRO-1147        Orbit Cooking Oil 147         Grocery            45200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1148       GRO-1148        Zenith Tea 148                Grocery            48000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1149       GRO-1149        Apex Sugar 149                Grocery             5100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1150       GRO-1150        Nova Spices 150               Grocery            15000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1151       ELE-1151        Nova Television 151           Electronics          700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1152       ELE-1152        Orbit Soundbar 152            Electronics        25900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1153       ELE-1153        Pak Remote 153                Electronics         2400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1154       ELE-1154        Orbit HDMI Cable 154          Electronics        29900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1155       ELE-1155        Zenith Wall Mount 155         Electronics         6300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1156       MOB-1156        Orbit Phone 156               Mobile              9800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1157       MOB-1157        Nova Phone Case 157           Mobile             10800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1158       MOB-1158        Orbit Charger 158             Mobile             32300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1159       MOB-1159        Nova Earbuds 159              Mobile              4300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1160       MOB-1160        Apex Screen Guard 160         Mobile              2100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1161       COM-1161        Orbit Laptop 161              Computers          47000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1162       COM-1162        Nova Mouse 162                Computers           2900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1163       COM-1163        Prime Keyboard 163            Computers          29700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1164       COM-1164        Pak Laptop Bag 164            Computers          46800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1165       COM-1165        Alpha USB Drive 165           Computers           2500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1166       KIT-1166        Nova Kettle 166               Kitchen            40300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1167       KIT-1167        Nova Toaster 167              Kitchen            49700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1168       KIT-1168        Orbit Blender 168             Kitchen            36100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1169       KIT-1169        Metro Knife Set 169           Kitchen            19500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1170       KIT-1170        Pak Pan 170                   Kitchen            11800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1171       BOO-1171        Prime Novel 171               Books              32300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1172       BOO-1172        Pak Notebook 172              Books              37700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1173       BOO-1173        Prime Dictionary 173          Books              36100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1174       BOO-1174        Alpha Pen Set 174             Books              37300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1175       BOO-1175        Orbit Bookmark 175            Books               5600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1176       CLO-1176        Pak Shirt 176                 Clothing           29100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1177       CLO-1177        Orbit Jeans 177               Clothing           48400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1178       CLO-1178        Pak Jacket 178                Clothing             600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1179       CLO-1179        Prime Socks 179               Clothing            5700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1180       CLO-1180        Pak Belt 180                  Clothing           27100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1181       SPO-1181        Apex Cricket Bat 181          Sports             31300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1182       SPO-1182        Orbit Ball 182                Sports             21500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1183       SPO-1183        Zenith Gloves 183             Sports             13700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1184       SPO-1184        Prime Pads 184                Sports             33400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1185       SPO-1185        Alpha Kit Bag 185             Sports              4100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1186       BEA-1186        Pak Face Wash 186             Beauty               800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1187       BEA-1187        Zenith Lotion 187             Beauty             30300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1188       BEA-1188        Pak Sunscreen 188             Beauty              1400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1189       BEA-1189        Nova Shampoo 189              Beauty             27900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1190       BEA-1190        Metro Comb 190                Beauty              6200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1191       TOY-1191        Prime Puzzle 191              Toys               17600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1192       TOY-1192        Pak Toy Car 192               Toys               30200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1193       TOY-1193        Metro Blocks 193              Toys               24400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1194       TOY-1194        Zenith Doll 194               Toys               17700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1195       TOY-1195        Pak Board Game 195            Toys               46000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1196       GRO-1196        Prime Rice 196                Grocery            22900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1197       GRO-1197        Alpha Cooking Oil 197         Grocery            33200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1198       GRO-1198        Alpha Tea 198                 Grocery            38300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1199       GRO-1199        Zenith Sugar 199              Grocery            11900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1200       GRO-1200        Pak Spices 200                Grocery            33400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1201       ELE-1201        Alpha Television 201          Electronics        29700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1202       ELE-1202        Nova Soundbar 202             Electronics        23500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1203       ELE-1203        Metro Remote 203              Electronics        44300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1204       ELE-1204        Nova HDMI Cable 204           Electronics        45900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1205       ELE-1205        Alpha Wall Mount 205          Electronics        29500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1206       MOB-1206        Alpha Phone 206               Mobile              2900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1207       MOB-1207        Nova Phone Case 207           Mobile              6200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1208       MOB-1208        Orbit Charger 208             Mobile             34100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1209       MOB-1209        Prime Earbuds 209             Mobile             30300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1210       MOB-1210        Orbit Screen Guard 210        Mobile             32600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1211       COM-1211        Nova Laptop 211               Computers          21000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1212       COM-1212        Alpha Mouse 212               Computers           1400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1213       COM-1213        Pak Keyboard 213              Computers           1400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1214       COM-1214        Pak Laptop Bag 214            Computers           5800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1215       COM-1215        Pak USB Drive 215             Computers          38800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1216       KIT-1216        Metro Kettle 216              Kitchen            39500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1217       KIT-1217        Pak Toaster 217               Kitchen            15800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1218       KIT-1218        Prime Blender 218             Kitchen            29900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1219       KIT-1219        Orbit Knife Set 219           Kitchen             1200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1220       KIT-1220        Apex Pan 220                  Kitchen            19900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1221       BOO-1221        Orbit Novel 221               Books              31500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1222       BOO-1222        Apex Notebook 222             Books               1900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1223       BOO-1223        Orbit Dictionary 223          Books              32200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1224       BOO-1224        Alpha Pen Set 224             Books              18200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1225       BOO-1225        Prime Bookmark 225            Books              19400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1226       CLO-1226        Apex Shirt 226                Clothing           23600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1227       CLO-1227        Alpha Jeans 227               Clothing           35700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1228       CLO-1228        Alpha Jacket 228              Clothing           17800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1229       CLO-1229        Apex Socks 229                Clothing           17700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1230       CLO-1230        Apex Belt 230                 Clothing           13600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1231       SPO-1231        Alpha Cricket Bat 231         Sports             15000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1232       SPO-1232        Metro Ball 232                Sports             17600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1233       SPO-1233        Orbit Gloves 233              Sports              8100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1234       SPO-1234        Zenith Pads 234               Sports             24900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1235       SPO-1235        Metro Kit Bag 235             Sports             16900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1236       BEA-1236        Orbit Face Wash 236           Beauty             19400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1237       BEA-1237        Prime Lotion 237              Beauty             24000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1238       BEA-1238        Zenith Sunscreen 238          Beauty             45900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1239       BEA-1239        Zenith Shampoo 239            Beauty               200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1240       BEA-1240        Orbit Comb 240                Beauty             12300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1241       TOY-1241        Metro Puzzle 241              Toys               22800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1242       TOY-1242        Metro Toy Car 242             Toys               49300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1243       TOY-1243        Orbit Blocks 243              Toys                1400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1244       TOY-1244        Alpha Doll 244                Toys               14900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1245       TOY-1245        Zenith Board Game 245         Toys               41800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1246       GRO-1246        Apex Rice 246                 Grocery            28900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1247       GRO-1247        Zenith Cooking Oil 247        Grocery            24800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1248       GRO-1248        Pak Tea 248                   Grocery            17100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1249       GRO-1249        Prime Sugar 249               Grocery            35700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1250       GRO-1250        Nova Spices 250               Grocery            32800
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1251       ELE-1251        Nova Television 251           Electronics        46700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1252       ELE-1252        Metro Soundbar 252            Electronics        47500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1253       ELE-1253        Nova Remote 253               Electronics        24700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1254       ELE-1254        Apex HDMI Cable 254           Electronics         5900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1255       ELE-1255        Orbit Wall Mount 255          Electronics        37200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1256       MOB-1256        Apex Phone 256                Mobile              8200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1257       MOB-1257        Alpha Phone Case 257          Mobile             48900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1258       MOB-1258        Zenith Charger 258            Mobile              9600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1259       MOB-1259        Pak Earbuds 259               Mobile             21400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1260       MOB-1260        Pak Screen Guard 260          Mobile             26100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1261       COM-1261        Apex Laptop 261               Computers           8900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1262       COM-1262        Prime Mouse 262               Computers          13900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1263       COM-1263        Zenith Keyboard 263           Computers          39400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1264       COM-1264        Zenith Laptop Bag 264         Computers           8200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1265       COM-1265        Orbit USB Drive 265           Computers          12100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1266       KIT-1266        Alpha Kettle 266              Kitchen            27900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1267       KIT-1267        Zenith Toaster 267            Kitchen            23700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1268       KIT-1268        Alpha Blender 268             Kitchen            39400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1269       KIT-1269        Orbit Knife Set 269           Kitchen            16700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1270       KIT-1270        Nova Pan 270                  Kitchen            38600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1271       BOO-1271        Metro Novel 271               Books              25400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1272       BOO-1272        Metro Notebook 272            Books              27900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1273       BOO-1273        Nova Dictionary 273           Books              36200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1274       BOO-1274        Zenith Pen Set 274            Books               3200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1275       BOO-1275        Pak Bookmark 275              Books              10500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1276       CLO-1276        Metro Shirt 276               Clothing           35400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1277       CLO-1277        Orbit Jeans 277               Clothing           14100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1278       CLO-1278        Orbit Jacket 278              Clothing           49500
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1279       CLO-1279        Orbit Socks 279               Clothing            8900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1280       CLO-1280        Apex Belt 280                 Clothing           16000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1281       SPO-1281        Apex Cricket Bat 281          Sports             30100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1282       SPO-1282        Nova Ball 282                 Sports             35000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1283       SPO-1283        Alpha Gloves 283              Sports             15400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1284       SPO-1284        Pak Pads 284                  Sports              7700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1285       SPO-1285        Prime Kit Bag 285             Sports             16300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1286       BEA-1286        Zenith Face Wash 286          Beauty             13000
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1287       BEA-1287        Orbit Lotion 287              Beauty             42300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1288       BEA-1288        Orbit Sunscreen 288           Beauty             22100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1289       BEA-1289        Apex Shampoo 289              Beauty             46200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1290       BEA-1290        Apex Comb 290                 Beauty              9300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1291       TOY-1291        Orbit Puzzle 291              Toys               36600
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1292       TOY-1292        Zenith Toy Car 292            Toys               31400
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1293       TOY-1293        Pak Blocks 293                Toys               16300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1294       TOY-1294        Orbit Doll 294                Toys               19200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1295       TOY-1295        Zenith Board Game 295         Toys               22200
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1296       GRO-1296        Pak Rice 296                  Grocery            11300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1297       GRO-1297        Apex Cooking Oil 297          Grocery            31900
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1298       GRO-1298        Prime Tea 298                 Grocery            41100
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1299       GRO-1299        Alpha Sugar 299               Grocery            42700
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice:   Product ID: 
+  ID         SKU             Name                          Category           Price
+  ---------------------------------------------------------------------------------
+  1300       GRO-1300        Alpha Spices 300              Grocery            32300
+  Remove this product? (y/n):   Removed from catalog, carts, orders and graph.
+
+--- Products ---
+  1. Add product
+  2. Remove product
+  3. Update price
+  4. Find by ID (AVL tree)
+  5. Find by SKU (hash table)
+  6. Filter by price range (AVL range search)
+  7. List by ID range
+  0. Back
+Choice: 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+  Products                : 700
+  AVL height (by ID)      : 10
+  AVL height (by price)   : 11
+  Hash buckets            : 1631
+  Hash load factor        : 42%
+  Longest hash chain      : 3
+  Customers with carts    : 0
+  Pending orders (queue)  : 14
+  Processed orders        : 1008
+  Graph vertices          : 700
+  Graph edges             : 1748
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

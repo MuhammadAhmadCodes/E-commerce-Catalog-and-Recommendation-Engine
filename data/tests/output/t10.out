@@ -1,0 +1,47 @@
+=== E-commerce Catalog and Recommendation Engine ===
+Data folder: <temp folder>/
+Loaded 1000 products and 2000 processed orders.
+
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: 
+--- Orders (25 pending, 2000 processed) ---
+  1. Process next order
+  2. Process all orders
+  3. View pending queue
+  4. View processed orders of a customer
+  0. Back
+Choice:   Processed:
+
+  Order #2001   Customer 157
+  ID        SKU            Name                        Category       Qty    Price   Subtotal
+  -------------------------------------------------------------------------------------------
+  1121      BOO-1121       Pak Novel 121               Books            1    46000      46000
+  1122      BOO-1122       Alpha Notebook 122          Books            2    39800      79600
+  1125      BOO-1125       Alpha Bookmark 125          Books            3      200        600
+  1595      TOY-1595       Apex Board Game 595         Toys             3    15400      46200
+  -------------------------------------------------------------------------------------------
+  Order total: Rs 172400
+
+--- Orders (24 pending, 2001 processed) ---
+  1. Process next order
+  2. Process all orders
+  3. View pending queue
+  4. View processed orders of a customer
+  0. Back
+Choice: 
+===== Main Menu =====
+  1. Products
+  2. Customer cart
+  3. Orders
+  4. Top 5 recommendations
+  5. Statistics
+  6. Dataset (generate or import)
+  0. Save and exit
+Choice: Data saved. Goodbye.

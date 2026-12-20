@@ -1,0 +1,2 @@
+printf 'garbage line\n1|a|b|c|zz\n\n' >> "$work/products.txt"
+printf '1|2|999999:1\n' >> "$work/orders.txt"

@@ -1,0 +1,1000 @@
+1001|ELE-1001|Pak Television 1|Electronics|1800
+1002|ELE-1002|Apex Soundbar 2|Electronics|47300
+1003|ELE-1003|Pak Remote 3|Electronics|43900
+1004|ELE-1004|Pak HDMI Cable 4|Electronics|46300
+1005|ELE-1005|Zenith Wall Mount 5|Electronics|3900
+1006|MOB-1006|Zenith Phone 6|Mobile|45700
+1007|MOB-1007|Alpha Phone Case 7|Mobile|44900
+1008|MOB-1008|Nova Charger 8|Mobile|43000
+1009|MOB-1009|Metro Earbuds 9|Mobile|18200
+1010|MOB-1010|Zenith Screen Guard 10|Mobile|19800
+1011|COM-1011|Metro Laptop 11|Computers|32000
+1012|COM-1012|Pak Mouse 12|Computers|27500
+1013|COM-1013|Pak Keyboard 13|Computers|16300
+1014|COM-1014|Metro Laptop Bag 14|Computers|29000
+1015|COM-1015|Nova USB Drive 15|Computers|47900
+1016|KIT-1016|Nova Kettle 16|Kitchen|36900
+1017|KIT-1017|Zenith Toaster 17|Kitchen|3900
+1018|KIT-1018|Alpha Blender 18|Kitchen|28300
+1019|KIT-1019|Zenith Knife Set 19|Kitchen|44400
+1020|KIT-1020|Alpha Pan 20|Kitchen|2500
+1021|BOO-1021|Zenith Novel 21|Books|1200
+1022|BOO-1022|Pak Notebook 22|Books|5000
+1023|BOO-1023|Prime Dictionary 23|Books|9300
+1024|BOO-1024|Apex Pen Set 24|Books|18800
+1025|BOO-1025|Prime Bookmark 25|Books|28700
+1026|CLO-1026|Zenith Shirt 26|Clothing|35000
+1027|CLO-1027|Zenith Jeans 27|Clothing|46400
+1028|CLO-1028|Metro Jacket 28|Clothing|23600
+1029|CLO-1029|Prime Socks 29|Clothing|5600
+1030|CLO-1030|Metro Belt 30|Clothing|31900
+1031|SPO-1031|Nova Cricket Bat 31|Sports|47700
+1032|SPO-1032|Apex Ball 32|Sports|500
+1033|SPO-1033|Nova Gloves 33|Sports|9100
+1034|SPO-1034|Zenith Pads 34|Sports|39800
+1035|SPO-1035|Prime Kit Bag 35|Sports|46200
+1036|BEA-1036|Alpha Face Wash 36|Beauty|10600
+1037|BEA-1037|Nova Lotion 37|Beauty|33000
+1038|BEA-1038|Apex Sunscreen 38|Beauty|38300
+1039|BEA-1039|Alpha Shampoo 39|Beauty|27400
+1040|BEA-1040|Alpha Comb 40|Beauty|30700
+1041|TOY-1041|Prime Puzzle 41|Toys|26800
+1042|TOY-1042|Metro Toy Car 42|Toys|21500
+1043|TOY-1043|Nova Blocks 43|Toys|19800
+1044|TOY-1044|Pak Doll 44|Toys|43800
+1045|TOY-1045|Pak Board Game 45|Toys|6100
+1046|GRO-1046|Orbit Rice 46|Grocery|16000
+1047|GRO-1047|Metro Cooking Oil 47|Grocery|1600
+1048|GRO-1048|Nova Tea 48|Grocery|46000
+1049|GRO-1049|Apex Sugar 49|Grocery|12300
+1050|GRO-1050|Zenith Spices 50|Grocery|32800
+1051|ELE-1051|Pak Television 51|Electronics|21600
+1052|ELE-1052|Apex Soundbar 52|Electronics|45500
+1053|ELE-1053|Zenith Remote 53|Electronics|27600
+1054|ELE-1054|Apex HDMI Cable 54|Electronics|19800
+1055|ELE-1055|Alpha Wall Mount 55|Electronics|45600
+1056|MOB-1056|Apex Phone 56|Mobile|5100
+1057|MOB-1057|Alpha Phone Case 57|Mobile|22100
+1058|MOB-1058|Orbit Charger 58|Mobile|15200
+1059|MOB-1059|Pak Earbuds 59|Mobile|44700
+1060|MOB-1060|Prime Screen Guard 60|Mobile|6100
+1061|COM-1061|Zenith Laptop 61|Computers|14400
+1062|COM-1062|Orbit Mouse 62|Computers|38300
+1063|COM-1063|Pak Keyboard 63|Computers|35500
+1064|COM-1064|Pak Laptop Bag 64|Computers|2500
+1065|COM-1065|Alpha USB Drive 65|Computers|18600
+1066|KIT-1066|Zenith Kettle 66|Kitchen|49600
+1067|KIT-1067|Alpha Toaster 67|Kitchen|30200
+1068|KIT-1068|Zenith Blender 68|Kitchen|19100
+1069|KIT-1069|Nova Knife Set 69|Kitchen|28700
+1070|KIT-1070|Alpha Pan 70|Kitchen|24700
+1071|BOO-1071|Apex Novel 71|Books|15400
+1072|BOO-1072|Orbit Notebook 72|Books|35200
+1073|BOO-1073|Metro Dictionary 73|Books|23700
+1074|BOO-1074|Nova Pen Set 74|Books|40100
+1075|BOO-1075|Alpha Bookmark 75|Books|44400
+1076|CLO-1076|Alpha Shirt 76|Clothing|6200
+1077|CLO-1077|Orbit Jeans 77|Clothing|4600
+1078|CLO-1078|Pak Jacket 78|Clothing|21000
+1079|CLO-1079|Metro Socks 79|Clothing|14200
+1080|CLO-1080|Orbit Belt 80|Clothing|32900
+1081|SPO-1081|Pak Cricket Bat 81|Sports|38200
+1082|SPO-1082|Apex Ball 82|Sports|22900
+1083|SPO-1083|Orbit Gloves 83|Sports|6000
+1084|SPO-1084|Alpha Pads 84|Sports|41600
+1085|SPO-1085|Nova Kit Bag 85|Sports|15400
+1086|BEA-1086|Pak Face Wash 86|Beauty|32000
+1087|BEA-1087|Alpha Lotion 87|Beauty|43400
+1088|BEA-1088|Prime Sunscreen 88|Beauty|9400
+1089|BEA-1089|Apex Shampoo 89|Beauty|41200
+1090|BEA-1090|Orbit Comb 90|Beauty|4600
+1091|TOY-1091|Prime Puzzle 91|Toys|6800
+1092|TOY-1092|Orbit Toy Car 92|Toys|42200
+1093|TOY-1093|Alpha Blocks 93|Toys|44300
+1094|TOY-1094|Prime Doll 94|Toys|37700
+1095|TOY-1095|Pak Board Game 95|Toys|17800
+1096|GRO-1096|Pak Rice 96|Grocery|8000
+1097|GRO-1097|Nova Cooking Oil 97|Grocery|35600
+1098|GRO-1098|Prime Tea 98|Grocery|29800
+1099|GRO-1099|Alpha Sugar 99|Grocery|9200
+1100|GRO-1100|Apex Spices 100|Grocery|13400
+1101|ELE-1101|Orbit Television 101|Electronics|18300
+1102|ELE-1102|Prime Soundbar 102|Electronics|27200
+1103|ELE-1103|Pak Remote 103|Electronics|21100
+1104|ELE-1104|Alpha HDMI Cable 104|Electronics|39100
+1105|ELE-1105|Nova Wall Mount 105|Electronics|33700
+1106|MOB-1106|Pak Phone 106|Mobile|31600
+1107|MOB-1107|Metro Phone Case 107|Mobile|36700
+1108|MOB-1108|Prime Charger 108|Mobile|11200
+1109|MOB-1109|Orbit Earbuds 109|Mobile|2500
+1110|MOB-1110|Alpha Screen Guard 110|Mobile|28100
+1111|COM-1111|Prime Laptop 111|Computers|36700
+1112|COM-1112|Apex Mouse 112|Computers|34700
+1113|COM-1113|Orbit Keyboard 113|Computers|9200
+1114|COM-1114|Pak Laptop Bag 114|Computers|49700
+1115|COM-1115|Orbit USB Drive 115|Computers|25500
+1116|KIT-1116|Prime Kettle 116|Kitchen|18800
+1117|KIT-1117|Alpha Toaster 117|Kitchen|27600
+1118|KIT-1118|Orbit Blender 118|Kitchen|43500
+1119|KIT-1119|Apex Knife Set 119|Kitchen|18700
+1120|KIT-1120|Pak Pan 120|Kitchen|45700
+1121|BOO-1121|Pak Novel 121|Books|46000
+1122|BOO-1122|Alpha Notebook 122|Books|39800
+1123|BOO-1123|Alpha Dictionary 123|Books|39100
+1124|BOO-1124|Pak Pen Set 124|Books|22700
+1125|BOO-1125|Alpha Bookmark 125|Books|200
+1126|CLO-1126|Apex Shirt 126|Clothing|35200
+1127|CLO-1127|Metro Jeans 127|Clothing|35300
+1128|CLO-1128|Apex Jacket 128|Clothing|5400
+1129|CLO-1129|Pak Socks 129|Clothing|26500
+1130|CLO-1130|Pak Belt 130|Clothing|13800
+1131|SPO-1131|Metro Cricket Bat 131|Sports|24800
+1132|SPO-1132|Prime Ball 132|Sports|26800
+1133|SPO-1133|Nova Gloves 133|Sports|39300
+1134|SPO-1134|Apex Pads 134|Sports|1900
+1135|SPO-1135|Apex Kit Bag 135|Sports|38200
+1136|BEA-1136|Orbit Face Wash 136|Beauty|36400
+1137|BEA-1137|Alpha Lotion 137|Beauty|46900
+1138|BEA-1138|Zenith Sunscreen 138|Beauty|47100
+1139|BEA-1139|Nova Shampoo 139|Beauty|1800
+1140|BEA-1140|Pak Comb 140|Beauty|38800
+1141|TOY-1141|Orbit Puzzle 141|Toys|30500
+1142|TOY-1142|Prime Toy Car 142|Toys|46000
+1143|TOY-1143|Apex Blocks 143|Toys|37200
+1144|TOY-1144|Alpha Doll 144|Toys|14700
+1145|TOY-1145|Alpha Board Game 145|Toys|16900
+1146|GRO-1146|Nova Rice 146|Grocery|39300
+1147|GRO-1147|Orbit Cooking Oil 147|Grocery|45200
+1148|GRO-1148|Zenith Tea 148|Grocery|48000
+1149|GRO-1149|Apex Sugar 149|Grocery|5100
+1150|GRO-1150|Nova Spices 150|Grocery|15000
+1151|ELE-1151|Nova Television 151|Electronics|700
+1152|ELE-1152|Orbit Soundbar 152|Electronics|25900
+1153|ELE-1153|Pak Remote 153|Electronics|2400
+1154|ELE-1154|Orbit HDMI Cable 154|Electronics|29900
+1155|ELE-1155|Zenith Wall Mount 155|Electronics|6300
+1156|MOB-1156|Orbit Phone 156|Mobile|9800
+1157|MOB-1157|Nova Phone Case 157|Mobile|10800
+1158|MOB-1158|Orbit Charger 158|Mobile|32300
+1159|MOB-1159|Nova Earbuds 159|Mobile|4300
+1160|MOB-1160|Apex Screen Guard 160|Mobile|2100
+1161|COM-1161|Orbit Laptop 161|Computers|47000
+1162|COM-1162|Nova Mouse 162|Computers|2900
+1163|COM-1163|Prime Keyboard 163|Computers|29700
+1164|COM-1164|Pak Laptop Bag 164|Computers|46800
+1165|COM-1165|Alpha USB Drive 165|Computers|2500
+1166|KIT-1166|Nova Kettle 166|Kitchen|40300
+1167|KIT-1167|Nova Toaster 167|Kitchen|49700
+1168|KIT-1168|Orbit Blender 168|Kitchen|36100
+1169|KIT-1169|Metro Knife Set 169|Kitchen|19500
+1170|KIT-1170|Pak Pan 170|Kitchen|11800
+1171|BOO-1171|Prime Novel 171|Books|32300
+1172|BOO-1172|Pak Notebook 172|Books|37700
+1173|BOO-1173|Prime Dictionary 173|Books|36100
+1174|BOO-1174|Alpha Pen Set 174|Books|37300
+1175|BOO-1175|Orbit Bookmark 175|Books|5600
+1176|CLO-1176|Pak Shirt 176|Clothing|29100
+1177|CLO-1177|Orbit Jeans 177|Clothing|48400
+1178|CLO-1178|Pak Jacket 178|Clothing|600
+1179|CLO-1179|Prime Socks 179|Clothing|5700
+1180|CLO-1180|Pak Belt 180|Clothing|27100
+1181|SPO-1181|Apex Cricket Bat 181|Sports|31300
+1182|SPO-1182|Orbit Ball 182|Sports|21500
+1183|SPO-1183|Zenith Gloves 183|Sports|13700
+1184|SPO-1184|Prime Pads 184|Sports|33400
+1185|SPO-1185|Alpha Kit Bag 185|Sports|4100
+1186|BEA-1186|Pak Face Wash 186|Beauty|800
+1187|BEA-1187|Zenith Lotion 187|Beauty|30300
+1188|BEA-1188|Pak Sunscreen 188|Beauty|1400
+1189|BEA-1189|Nova Shampoo 189|Beauty|27900
+1190|BEA-1190|Metro Comb 190|Beauty|6200
+1191|TOY-1191|Prime Puzzle 191|Toys|17600
+1192|TOY-1192|Pak Toy Car 192|Toys|30200
+1193|TOY-1193|Metro Blocks 193|Toys|24400
+1194|TOY-1194|Zenith Doll 194|Toys|17700
+1195|TOY-1195|Pak Board Game 195|Toys|46000
+1196|GRO-1196|Prime Rice 196|Grocery|22900
+1197|GRO-1197|Alpha Cooking Oil 197|Grocery|33200
+1198|GRO-1198|Alpha Tea 198|Grocery|38300
+1199|GRO-1199|Zenith Sugar 199|Grocery|11900
+1200|GRO-1200|Pak Spices 200|Grocery|33400
+1201|ELE-1201|Alpha Television 201|Electronics|29700
+1202|ELE-1202|Nova Soundbar 202|Electronics|23500
+1203|ELE-1203|Metro Remote 203|Electronics|44300
+1204|ELE-1204|Nova HDMI Cable 204|Electronics|45900
+1205|ELE-1205|Alpha Wall Mount 205|Electronics|29500
+1206|MOB-1206|Alpha Phone 206|Mobile|2900
+1207|MOB-1207|Nova Phone Case 207|Mobile|6200
+1208|MOB-1208|Orbit Charger 208|Mobile|34100
+1209|MOB-1209|Prime Earbuds 209|Mobile|30300
+1210|MOB-1210|Orbit Screen Guard 210|Mobile|32600
+1211|COM-1211|Nova Laptop 211|Computers|21000
+1212|COM-1212|Alpha Mouse 212|Computers|1400
+1213|COM-1213|Pak Keyboard 213|Computers|1400
+1214|COM-1214|Pak Laptop Bag 214|Computers|5800
+1215|COM-1215|Pak USB Drive 215|Computers|38800
+1216|KIT-1216|Metro Kettle 216|Kitchen|39500
+1217|KIT-1217|Pak Toaster 217|Kitchen|15800
+1218|KIT-1218|Prime Blender 218|Kitchen|29900
+1219|KIT-1219|Orbit Knife Set 219|Kitchen|1200
+1220|KIT-1220|Apex Pan 220|Kitchen|19900
+1221|BOO-1221|Orbit Novel 221|Books|31500
+1222|BOO-1222|Apex Notebook 222|Books|1900
+1223|BOO-1223|Orbit Dictionary 223|Books|32200
+1224|BOO-1224|Alpha Pen Set 224|Books|18200
+1225|BOO-1225|Prime Bookmark 225|Books|19400
+1226|CLO-1226|Apex Shirt 226|Clothing|23600
+1227|CLO-1227|Alpha Jeans 227|Clothing|35700
+1228|CLO-1228|Alpha Jacket 228|Clothing|17800
+1229|CLO-1229|Apex Socks 229|Clothing|17700
+1230|CLO-1230|Apex Belt 230|Clothing|13600
+1231|SPO-1231|Alpha Cricket Bat 231|Sports|15000
+1232|SPO-1232|Metro Ball 232|Sports|17600
+1233|SPO-1233|Orbit Gloves 233|Sports|8100
+1234|SPO-1234|Zenith Pads 234|Sports|24900
+1235|SPO-1235|Metro Kit Bag 235|Sports|16900
+1236|BEA-1236|Orbit Face Wash 236|Beauty|19400
+1237|BEA-1237|Prime Lotion 237|Beauty|24000
+1238|BEA-1238|Zenith Sunscreen 238|Beauty|45900
+1239|BEA-1239|Zenith Shampoo 239|Beauty|200
+1240|BEA-1240|Orbit Comb 240|Beauty|12300
+1241|TOY-1241|Metro Puzzle 241|Toys|22800
+1242|TOY-1242|Metro Toy Car 242|Toys|49300
+1243|TOY-1243|Orbit Blocks 243|Toys|1400
+1244|TOY-1244|Alpha Doll 244|Toys|14900
+1245|TOY-1245|Zenith Board Game 245|Toys|41800
+1246|GRO-1246|Apex Rice 246|Grocery|28900
+1247|GRO-1247|Zenith Cooking Oil 247|Grocery|24800
+1248|GRO-1248|Pak Tea 248|Grocery|17100
+1249|GRO-1249|Prime Sugar 249|Grocery|35700
+1250|GRO-1250|Nova Spices 250|Grocery|32800
+1251|ELE-1251|Nova Television 251|Electronics|46700
+1252|ELE-1252|Metro Soundbar 252|Electronics|47500
+1253|ELE-1253|Nova Remote 253|Electronics|24700
+1254|ELE-1254|Apex HDMI Cable 254|Electronics|5900
+1255|ELE-1255|Orbit Wall Mount 255|Electronics|37200
+1256|MOB-1256|Apex Phone 256|Mobile|8200
+1257|MOB-1257|Alpha Phone Case 257|Mobile|48900
+1258|MOB-1258|Zenith Charger 258|Mobile|9600
+1259|MOB-1259|Pak Earbuds 259|Mobile|21400
+1260|MOB-1260|Pak Screen Guard 260|Mobile|26100
+1261|COM-1261|Apex Laptop 261|Computers|8900
+1262|COM-1262|Prime Mouse 262|Computers|13900
+1263|COM-1263|Zenith Keyboard 263|Computers|39400
+1264|COM-1264|Zenith Laptop Bag 264|Computers|8200
+1265|COM-1265|Orbit USB Drive 265|Computers|12100
+1266|KIT-1266|Alpha Kettle 266|Kitchen|27900
+1267|KIT-1267|Zenith Toaster 267|Kitchen|23700
+1268|KIT-1268|Alpha Blender 268|Kitchen|39400
+1269|KIT-1269|Orbit Knife Set 269|Kitchen|16700
+1270|KIT-1270|Nova Pan 270|Kitchen|38600
+1271|BOO-1271|Metro Novel 271|Books|25400
+1272|BOO-1272|Metro Notebook 272|Books|27900
+1273|BOO-1273|Nova Dictionary 273|Books|36200
+1274|BOO-1274|Zenith Pen Set 274|Books|3200
+1275|BOO-1275|Pak Bookmark 275|Books|10500
+1276|CLO-1276|Metro Shirt 276|Clothing|35400
+1277|CLO-1277|Orbit Jeans 277|Clothing|14100
+1278|CLO-1278|Orbit Jacket 278|Clothing|49500
+1279|CLO-1279|Orbit Socks 279|Clothing|8900
+1280|CLO-1280|Apex Belt 280|Clothing|16000
+1281|SPO-1281|Apex Cricket Bat 281|Sports|30100
+1282|SPO-1282|Nova Ball 282|Sports|35000
+1283|SPO-1283|Alpha Gloves 283|Sports|15400
+1284|SPO-1284|Pak Pads 284|Sports|7700
+1285|SPO-1285|Prime Kit Bag 285|Sports|16300
+1286|BEA-1286|Zenith Face Wash 286|Beauty|13000
+1287|BEA-1287|Orbit Lotion 287|Beauty|42300
+1288|BEA-1288|Orbit Sunscreen 288|Beauty|22100
+1289|BEA-1289|Apex Shampoo 289|Beauty|46200
+1290|BEA-1290|Apex Comb 290|Beauty|9300
+1291|TOY-1291|Orbit Puzzle 291|Toys|36600
+1292|TOY-1292|Zenith Toy Car 292|Toys|31400
+1293|TOY-1293|Pak Blocks 293|Toys|16300
+1294|TOY-1294|Orbit Doll 294|Toys|19200
+1295|TOY-1295|Zenith Board Game 295|Toys|22200
+1296|GRO-1296|Pak Rice 296|Grocery|11300
+1297|GRO-1297|Apex Cooking Oil 297|Grocery|31900
+1298|GRO-1298|Prime Tea 298|Grocery|41100
+1299|GRO-1299|Alpha Sugar 299|Grocery|42700
+1300|GRO-1300|Alpha Spices 300|Grocery|32300
+1301|ELE-1301|Alpha Television 301|Electronics|34200
+1302|ELE-1302|Metro Soundbar 302|Electronics|31200
+1303|ELE-1303|Apex Remote 303|Electronics|45000
+1304|ELE-1304|Prime HDMI Cable 304|Electronics|45300
+1305|ELE-1305|Pak Wall Mount 305|Electronics|43400
+1306|MOB-1306|Zenith Phone 306|Mobile|41000
+1307|MOB-1307|Alpha Phone Case 307|Mobile|10400
+1308|MOB-1308|Alpha Charger 308|Mobile|29400
+1309|MOB-1309|Nova Earbuds 309|Mobile|13500
+1310|MOB-1310|Metro Screen Guard 310|Mobile|44700
+1311|COM-1311|Zenith Laptop 311|Computers|46200
+1312|COM-1312|Prime Mouse 312|Computers|13400
+1313|COM-1313|Nova Keyboard 313|Computers|15200
+1314|COM-1314|Apex Laptop Bag 314|Computers|19400
+1315|COM-1315|Zenith USB Drive 315|Computers|13000
+1316|KIT-1316|Orbit Kettle 316|Kitchen|41900
+1317|KIT-1317|Apex Toaster 317|Kitchen|37000
+1318|KIT-1318|Orbit Blender 318|Kitchen|34400
+1319|KIT-1319|Metro Knife Set 319|Kitchen|18500
+1320|KIT-1320|Zenith Pan 320|Kitchen|19800
+1321|BOO-1321|Pak Novel 321|Books|49500
+1322|BOO-1322|Metro Notebook 322|Books|3100
+1323|BOO-1323|Nova Dictionary 323|Books|19700
+1324|BOO-1324|Orbit Pen Set 324|Books|28500
+1325|BOO-1325|Prime Bookmark 325|Books|17500
+1326|CLO-1326|Prime Shirt 326|Clothing|12500
+1327|CLO-1327|Pak Jeans 327|Clothing|18000
+1328|CLO-1328|Pak Jacket 328|Clothing|22200
+1329|CLO-1329|Alpha Socks 329|Clothing|11200
+1330|CLO-1330|Prime Belt 330|Clothing|13000
+1331|SPO-1331|Prime Cricket Bat 331|Sports|19000
+1332|SPO-1332|Orbit Ball 332|Sports|23400
+1333|SPO-1333|Apex Gloves 333|Sports|20700
+1334|SPO-1334|Prime Pads 334|Sports|36900
+1335|SPO-1335|Nova Kit Bag 335|Sports|27700
+1336|BEA-1336|Apex Face Wash 336|Beauty|7900
+1337|BEA-1337|Metro Lotion 337|Beauty|37600
+1338|BEA-1338|Alpha Sunscreen 338|Beauty|24900
+1339|BEA-1339|Zenith Shampoo 339|Beauty|28200
+1340|BEA-1340|Nova Comb 340|Beauty|15400
+1341|TOY-1341|Nova Puzzle 341|Toys|22400
+1342|TOY-1342|Pak Toy Car 342|Toys|29700
+1343|TOY-1343|Pak Blocks 343|Toys|1500
+1344|TOY-1344|Alpha Doll 344|Toys|3200
+1345|TOY-1345|Apex Board Game 345|Toys|30400
+1346|GRO-1346|Zenith Rice 346|Grocery|22700
+1347|GRO-1347|Orbit Cooking Oil 347|Grocery|6700
+1348|GRO-1348|Zenith Tea 348|Grocery|8300
+1349|GRO-1349|Prime Sugar 349|Grocery|300
+1350|GRO-1350|Orbit Spices 350|Grocery|6400
+1351|ELE-1351|Nova Television 351|Electronics|14200
+1352|ELE-1352|Alpha Soundbar 352|Electronics|18900
+1353|ELE-1353|Nova Remote 353|Electronics|24700
+1354|ELE-1354|Apex HDMI Cable 354|Electronics|44400
+1355|ELE-1355|Nova Wall Mount 355|Electronics|13300
+1356|MOB-1356|Nova Phone 356|Mobile|10200
+1357|MOB-1357|Metro Phone Case 357|Mobile|30800
+1358|MOB-1358|Alpha Charger 358|Mobile|10900
+1359|MOB-1359|Nova Earbuds 359|Mobile|1800
+1360|MOB-1360|Prime Screen Guard 360|Mobile|9100
+1361|COM-1361|Prime Laptop 361|Computers|20100
+1362|COM-1362|Alpha Mouse 362|Computers|47100
+1363|COM-1363|Pak Keyboard 363|Computers|33000
+1364|COM-1364|Alpha Laptop Bag 364|Computers|24900
+1365|COM-1365|Pak USB Drive 365|Computers|24600
+1366|KIT-1366|Pak Kettle 366|Kitchen|35100
+1367|KIT-1367|Orbit Toaster 367|Kitchen|35500
+1368|KIT-1368|Pak Blender 368|Kitchen|34000
+1369|KIT-1369|Zenith Knife Set 369|Kitchen|38500
+1370|KIT-1370|Pak Pan 370|Kitchen|13400
+1371|BOO-1371|Apex Novel 371|Books|6300
+1372|BOO-1372|Metro Notebook 372|Books|32700
+1373|BOO-1373|Pak Dictionary 373|Books|12200
+1374|BOO-1374|Prime Pen Set 374|Books|31200
+1375|BOO-1375|Orbit Bookmark 375|Books|35800
+1376|CLO-1376|Prime Shirt 376|Clothing|45100
+1377|CLO-1377|Zenith Jeans 377|Clothing|7000
+1378|CLO-1378|Alpha Jacket 378|Clothing|27900
+1379|CLO-1379|Apex Socks 379|Clothing|24700
+1380|CLO-1380|Zenith Belt 380|Clothing|49200
+1381|SPO-1381|Nova Cricket Bat 381|Sports|11800
+1382|SPO-1382|Metro Ball 382|Sports|7900
+1383|SPO-1383|Prime Gloves 383|Sports|37300
+1384|SPO-1384|Prime Pads 384|Sports|42100
+1385|SPO-1385|Prime Kit Bag 385|Sports|37900
+1386|BEA-1386|Orbit Face Wash 386|Beauty|48400
+1387|BEA-1387|Pak Lotion 387|Beauty|20200
+1388|BEA-1388|Zenith Sunscreen 388|Beauty|46100
+1389|BEA-1389|Apex Shampoo 389|Beauty|28800
+1390|BEA-1390|Nova Comb 390|Beauty|40800
+1391|TOY-1391|Alpha Puzzle 391|Toys|24400
+1392|TOY-1392|Prime Toy Car 392|Toys|22700
+1393|TOY-1393|Orbit Blocks 393|Toys|3600
+1394|TOY-1394|Metro Doll 394|Toys|8300
+1395|TOY-1395|Orbit Board Game 395|Toys|9800
+1396|GRO-1396|Metro Rice 396|Grocery|4600
+1397|GRO-1397|Pak Cooking Oil 397|Grocery|21100
+1398|GRO-1398|Nova Tea 398|Grocery|33600
+1399|GRO-1399|Nova Sugar 399|Grocery|24100
+1400|GRO-1400|Pak Spices 400|Grocery|46300
+1401|ELE-1401|Pak Television 401|Electronics|3700
+1402|ELE-1402|Zenith Soundbar 402|Electronics|25100
+1403|ELE-1403|Prime Remote 403|Electronics|29300
+1404|ELE-1404|Prime HDMI Cable 404|Electronics|42000
+1405|ELE-1405|Alpha Wall Mount 405|Electronics|21900
+1406|MOB-1406|Alpha Phone 406|Mobile|34300
+1407|MOB-1407|Pak Phone Case 407|Mobile|12500
+1408|MOB-1408|Metro Charger 408|Mobile|600
+1409|MOB-1409|Orbit Earbuds 409|Mobile|45200
+1410|MOB-1410|Alpha Screen Guard 410|Mobile|800
+1411|COM-1411|Orbit Laptop 411|Computers|47600
+1412|COM-1412|Zenith Mouse 412|Computers|14700
+1413|COM-1413|Pak Keyboard 413|Computers|49000
+1414|COM-1414|Zenith Laptop Bag 414|Computers|34300
+1415|COM-1415|Apex USB Drive 415|Computers|27800
+1416|KIT-1416|Zenith Kettle 416|Kitchen|12700
+1417|KIT-1417|Alpha Toaster 417|Kitchen|45400
+1418|KIT-1418|Zenith Blender 418|Kitchen|25200
+1419|KIT-1419|Orbit Knife Set 419|Kitchen|9500
+1420|KIT-1420|Prime Pan 420|Kitchen|41300
+1421|BOO-1421|Orbit Novel 421|Books|13500
+1422|BOO-1422|Metro Notebook 422|Books|20900
+1423|BOO-1423|Metro Dictionary 423|Books|35700
+1424|BOO-1424|Metro Pen Set 424|Books|46700
+1425|BOO-1425|Pak Bookmark 425|Books|34300
+1426|CLO-1426|Zenith Shirt 426|Clothing|25200
+1427|CLO-1427|Prime Jeans 427|Clothing|12900
+1428|CLO-1428|Zenith Jacket 428|Clothing|26000
+1429|CLO-1429|Pak Socks 429|Clothing|39600
+1430|CLO-1430|Orbit Belt 430|Clothing|39800
+1431|SPO-1431|Orbit Cricket Bat 431|Sports|18600
+1432|SPO-1432|Zenith Ball 432|Sports|10200
+1433|SPO-1433|Metro Gloves 433|Sports|28600
+1434|SPO-1434|Pak Pads 434|Sports|44800
+1435|SPO-1435|Pak Kit Bag 435|Sports|19300
+1436|BEA-1436|Pak Face Wash 436|Beauty|34000
+1437|BEA-1437|Nova Lotion 437|Beauty|31700
+1438|BEA-1438|Zenith Sunscreen 438|Beauty|300
+1439|BEA-1439|Alpha Shampoo 439|Beauty|36700
+1440|BEA-1440|Pak Comb 440|Beauty|38400
+1441|TOY-1441|Prime Puzzle 441|Toys|21000
+1442|TOY-1442|Alpha Toy Car 442|Toys|36000
+1443|TOY-1443|Alpha Blocks 443|Toys|40900
+1444|TOY-1444|Prime Doll 444|Toys|300
+1445|TOY-1445|Orbit Board Game 445|Toys|48700
+1446|GRO-1446|Alpha Rice 446|Grocery|11300
+1447|GRO-1447|Pak Cooking Oil 447|Grocery|32300
+1448|GRO-1448|Prime Tea 448|Grocery|11600
+1449|GRO-1449|Zenith Sugar 449|Grocery|18200
+1450|GRO-1450|Zenith Spices 450|Grocery|23700
+1451|ELE-1451|Metro Television 451|Electronics|22500
+1452|ELE-1452|Prime Soundbar 452|Electronics|32000
+1453|ELE-1453|Orbit Remote 453|Electronics|40000
+1454|ELE-1454|Alpha HDMI Cable 454|Electronics|31500
+1455|ELE-1455|Alpha Wall Mount 455|Electronics|29400
+1456|MOB-1456|Pak Phone 456|Mobile|800
+1457|MOB-1457|Zenith Phone Case 457|Mobile|41100
+1458|MOB-1458|Orbit Charger 458|Mobile|20600
+1459|MOB-1459|Prime Earbuds 459|Mobile|23900
+1460|MOB-1460|Alpha Screen Guard 460|Mobile|42700
+1461|COM-1461|Apex Laptop 461|Computers|29200
+1462|COM-1462|Zenith Mouse 462|Computers|44600
+1463|COM-1463|Prime Keyboard 463|Computers|20600
+1464|COM-1464|Zenith Laptop Bag 464|Computers|25700
+1465|COM-1465|Pak USB Drive 465|Computers|14400
+1466|KIT-1466|Nova Kettle 466|Kitchen|38500
+1467|KIT-1467|Apex Toaster 467|Kitchen|10100
+1468|KIT-1468|Orbit Blender 468|Kitchen|35100
+1469|KIT-1469|Nova Knife Set 469|Kitchen|25100
+1470|KIT-1470|Metro Pan 470|Kitchen|1000
+1471|BOO-1471|Prime Novel 471|Books|43200
+1472|BOO-1472|Pak Notebook 472|Books|6100
+1473|BOO-1473|Metro Dictionary 473|Books|16300
+1474|BOO-1474|Metro Pen Set 474|Books|32000
+1475|BOO-1475|Orbit Bookmark 475|Books|1200
+1476|CLO-1476|Pak Shirt 476|Clothing|17600
+1477|CLO-1477|Zenith Jeans 477|Clothing|2500
+1478|CLO-1478|Alpha Jacket 478|Clothing|26600
+1479|CLO-1479|Prime Socks 479|Clothing|35400
+1480|CLO-1480|Nova Belt 480|Clothing|3500
+1481|SPO-1481|Orbit Cricket Bat 481|Sports|46900
+1482|SPO-1482|Pak Ball 482|Sports|1900
+1483|SPO-1483|Prime Gloves 483|Sports|5500
+1484|SPO-1484|Orbit Pads 484|Sports|42600
+1485|SPO-1485|Nova Kit Bag 485|Sports|5200
+1486|BEA-1486|Alpha Face Wash 486|Beauty|48500
+1487|BEA-1487|Metro Lotion 487|Beauty|43900
+1488|BEA-1488|Alpha Sunscreen 488|Beauty|47800
+1489|BEA-1489|Metro Shampoo 489|Beauty|39700
+1490|BEA-1490|Orbit Comb 490|Beauty|22100
+1491|TOY-1491|Alpha Puzzle 491|Toys|2800
+1492|TOY-1492|Alpha Toy Car 492|Toys|6900
+1493|TOY-1493|Prime Blocks 493|Toys|2700
+1494|TOY-1494|Orbit Doll 494|Toys|48400
+1495|TOY-1495|Metro Board Game 495|Toys|38900
+1496|GRO-1496|Prime Rice 496|Grocery|17000
+1497|GRO-1497|Apex Cooking Oil 497|Grocery|30600
+1498|GRO-1498|Pak Tea 498|Grocery|48300
+1499|GRO-1499|Zenith Sugar 499|Grocery|26900
+1500|GRO-1500|Nova Spices 500|Grocery|4800
+1501|ELE-1501|Metro Television 501|Electronics|23000
+1502|ELE-1502|Alpha Soundbar 502|Electronics|13400
+1503|ELE-1503|Orbit Remote 503|Electronics|23400
+1504|ELE-1504|Alpha HDMI Cable 504|Electronics|24200
+1505|ELE-1505|Metro Wall Mount 505|Electronics|16500
+1506|MOB-1506|Prime Phone 506|Mobile|22400
+1507|MOB-1507|Orbit Phone Case 507|Mobile|37300
+1508|MOB-1508|Alpha Charger 508|Mobile|29600
+1509|MOB-1509|Nova Earbuds 509|Mobile|17900
+1510|MOB-1510|Apex Screen Guard 510|Mobile|48600
+1511|COM-1511|Nova Laptop 511|Computers|43500
+1512|COM-1512|Pak Mouse 512|Computers|49000
+1513|COM-1513|Nova Keyboard 513|Computers|11300
+1514|COM-1514|Alpha Laptop Bag 514|Computers|47000
+1515|COM-1515|Prime USB Drive 515|Computers|38700
+1516|KIT-1516|Metro Kettle 516|Kitchen|600
+1517|KIT-1517|Apex Toaster 517|Kitchen|42400
+1518|KIT-1518|Prime Blender 518|Kitchen|24400
+1519|KIT-1519|Orbit Knife Set 519|Kitchen|45000
+1520|KIT-1520|Zenith Pan 520|Kitchen|14900
+1521|BOO-1521|Nova Novel 521|Books|12000
+1522|BOO-1522|Metro Notebook 522|Books|34100
+1523|BOO-1523|Orbit Dictionary 523|Books|37700
+1524|BOO-1524|Metro Pen Set 524|Books|32500
+1525|BOO-1525|Prime Bookmark 525|Books|4200
+1526|CLO-1526|Alpha Shirt 526|Clothing|35100
+1527|CLO-1527|Alpha Jeans 527|Clothing|12500
+1528|CLO-1528|Metro Jacket 528|Clothing|8500
+1529|CLO-1529|Prime Socks 529|Clothing|39500
+1530|CLO-1530|Metro Belt 530|Clothing|47100
+1531|SPO-1531|Apex Cricket Bat 531|Sports|35500
+1532|SPO-1532|Orbit Ball 532|Sports|30100
+1533|SPO-1533|Nova Gloves 533|Sports|20600
+1534|SPO-1534|Metro Pads 534|Sports|39800
+1535|SPO-1535|Alpha Kit Bag 535|Sports|20000
+1536|BEA-1536|Orbit Face Wash 536|Beauty|42300
+1537|BEA-1537|Pak Lotion 537|Beauty|10400
+1538|BEA-1538|Prime Sunscreen 538|Beauty|44100
+1539|BEA-1539|Zenith Shampoo 539|Beauty|36000
+1540|BEA-1540|Alpha Comb 540|Beauty|3200
+1541|TOY-1541|Orbit Puzzle 541|Toys|1300
+1542|TOY-1542|Alpha Toy Car 542|Toys|11400
+1543|TOY-1543|Pak Blocks 543|Toys|1700
+1544|TOY-1544|Metro Doll 544|Toys|37200
+1545|TOY-1545|Zenith Board Game 545|Toys|46100
+1546|GRO-1546|Alpha Rice 546|Grocery|24000
+1547|GRO-1547|Pak Cooking Oil 547|Grocery|38100
+1548|GRO-1548|Orbit Tea 548|Grocery|32000
+1549|GRO-1549|Alpha Sugar 549|Grocery|2000
+1550|GRO-1550|Prime Spices 550|Grocery|46800
+1551|ELE-1551|Zenith Television 551|Electronics|43800
+1552|ELE-1552|Pak Soundbar 552|Electronics|11200
+1553|ELE-1553|Alpha Remote 553|Electronics|46400
+1554|ELE-1554|Orbit HDMI Cable 554|Electronics|23500
+1555|ELE-1555|Orbit Wall Mount 555|Electronics|19500
+1556|MOB-1556|Alpha Phone 556|Mobile|8200
+1557|MOB-1557|Metro Phone Case 557|Mobile|43900
+1558|MOB-1558|Nova Charger 558|Mobile|12700
+1559|MOB-1559|Apex Earbuds 559|Mobile|4100
+1560|MOB-1560|Nova Screen Guard 560|Mobile|41900
+1561|COM-1561|Nova Laptop 561|Computers|25100
+1562|COM-1562|Pak Mouse 562|Computers|48800
+1563|COM-1563|Nova Keyboard 563|Computers|22200
+1564|COM-1564|Orbit Laptop Bag 564|Computers|34700
+1565|COM-1565|Metro USB Drive 565|Computers|9800
+1566|KIT-1566|Metro Kettle 566|Kitchen|1900
+1567|KIT-1567|Zenith Toaster 567|Kitchen|43400
+1568|KIT-1568|Zenith Blender 568|Kitchen|2600
+1569|KIT-1569|Orbit Knife Set 569|Kitchen|23800
+1570|KIT-1570|Prime Pan 570|Kitchen|48300
+1571|BOO-1571|Pak Novel 571|Books|25400
+1572|BOO-1572|Prime Notebook 572|Books|6100
+1573|BOO-1573|Orbit Dictionary 573|Books|2300
+1574|BOO-1574|Nova Pen Set 574|Books|9600
+1575|BOO-1575|Prime Bookmark 575|Books|20800
+1576|CLO-1576|Orbit Shirt 576|Clothing|46200
+1577|CLO-1577|Pak Jeans 577|Clothing|47900
+1578|CLO-1578|Pak Jacket 578|Clothing|12200
+1579|CLO-1579|Zenith Socks 579|Clothing|30000
+1580|CLO-1580|Prime Belt 580|Clothing|400
+1581|SPO-1581|Metro Cricket Bat 581|Sports|43600
+1582|SPO-1582|Pak Ball 582|Sports|10300
+1583|SPO-1583|Apex Gloves 583|Sports|37600
+1584|SPO-1584|Metro Pads 584|Sports|3600
+1585|SPO-1585|Pak Kit Bag 585|Sports|30200
+1586|BEA-1586|Zenith Face Wash 586|Beauty|12000
+1587|BEA-1587|Prime Lotion 587|Beauty|16900
+1588|BEA-1588|Alpha Sunscreen 588|Beauty|46900
+1589|BEA-1589|Nova Shampoo 589|Beauty|44000
+1590|BEA-1590|Zenith Comb 590|Beauty|34300
+1591|TOY-1591|Pak Puzzle 591|Toys|23200
+1592|TOY-1592|Zenith Toy Car 592|Toys|36500
+1593|TOY-1593|Alpha Blocks 593|Toys|33100
+1594|TOY-1594|Alpha Doll 594|Toys|46200
+1595|TOY-1595|Apex Board Game 595|Toys|15400
+1596|GRO-1596|Prime Rice 596|Grocery|29700
+1597|GRO-1597|Pak Cooking Oil 597|Grocery|44400
+1598|GRO-1598|Nova Tea 598|Grocery|40000
+1599|GRO-1599|Zenith Sugar 599|Grocery|28500
+1600|GRO-1600|Zenith Spices 600|Grocery|7800
+1601|ELE-1601|Alpha Television 601|Electronics|22200
+1602|ELE-1602|Metro Soundbar 602|Electronics|5100
+1603|ELE-1603|Nova Remote 603|Electronics|28300
+1604|ELE-1604|Orbit HDMI Cable 604|Electronics|7700
+1605|ELE-1605|Orbit Wall Mount 605|Electronics|36300
+1606|MOB-1606|Zenith Phone 606|Mobile|22700
+1607|MOB-1607|Nova Phone Case 607|Mobile|44500
+1608|MOB-1608|Pak Charger 608|Mobile|42900
+1609|MOB-1609|Apex Earbuds 609|Mobile|12700
+1610|MOB-1610|Orbit Screen Guard 610|Mobile|25500
+1611|COM-1611|Nova Laptop 611|Computers|13000
+1612|COM-1612|Metro Mouse 612|Computers|22600
+1613|COM-1613|Apex Keyboard 613|Computers|42000
+1614|COM-1614|Apex Laptop Bag 614|Computers|24600
+1615|COM-1615|Alpha USB Drive 615|Computers|2000
+1616|KIT-1616|Prime Kettle 616|Kitchen|9100
+1617|KIT-1617|Orbit Toaster 617|Kitchen|34200
+1618|KIT-1618|Zenith Blender 618|Kitchen|34900
+1619|KIT-1619|Orbit Knife Set 619|Kitchen|10500
+1620|KIT-1620|Alpha Pan 620|Kitchen|23900
+1621|BOO-1621|Nova Novel 621|Books|28800
+1622|BOO-1622|Metro Notebook 622|Books|18100
+1623|BOO-1623|Alpha Dictionary 623|Books|46100
+1624|BOO-1624|Alpha Pen Set 624|Books|16900
+1625|BOO-1625|Pak Bookmark 625|Books|48900
+1626|CLO-1626|Nova Shirt 626|Clothing|35500
+1627|CLO-1627|Pak Jeans 627|Clothing|10400
+1628|CLO-1628|Alpha Jacket 628|Clothing|42400
+1629|CLO-1629|Prime Socks 629|Clothing|37000
+1630|CLO-1630|Alpha Belt 630|Clothing|1800
+1631|SPO-1631|Alpha Cricket Bat 631|Sports|5600
+1632|SPO-1632|Apex Ball 632|Sports|43300
+1633|SPO-1633|Pak Gloves 633|Sports|29100
+1634|SPO-1634|Alpha Pads 634|Sports|35200
+1635|SPO-1635|Orbit Kit Bag 635|Sports|42200
+1636|BEA-1636|Metro Face Wash 636|Beauty|43000
+1637|BEA-1637|Orbit Lotion 637|Beauty|25800
+1638|BEA-1638|Zenith Sunscreen 638|Beauty|14500
+1639|BEA-1639|Nova Shampoo 639|Beauty|27400
+1640|BEA-1640|Pak Comb 640|Beauty|30100
+1641|TOY-1641|Alpha Puzzle 641|Toys|13700
+1642|TOY-1642|Orbit Toy Car 642|Toys|25700
+1643|TOY-1643|Zenith Blocks 643|Toys|5300
+1644|TOY-1644|Zenith Doll 644|Toys|8700
+1645|TOY-1645|Prime Board Game 645|Toys|14200
+1646|GRO-1646|Orbit Rice 646|Grocery|34700
+1647|GRO-1647|Orbit Cooking Oil 647|Grocery|20700
+1648|GRO-1648|Pak Tea 648|Grocery|20400
+1649|GRO-1649|Metro Sugar 649|Grocery|31900
+1650|GRO-1650|Prime Spices 650|Grocery|4700
+1651|ELE-1651|Nova Television 651|Electronics|3700
+1652|ELE-1652|Prime Soundbar 652|Electronics|27900
+1653|ELE-1653|Apex Remote 653|Electronics|40400
+1654|ELE-1654|Pak HDMI Cable 654|Electronics|43900
+1655|ELE-1655|Orbit Wall Mount 655|Electronics|47300
+1656|MOB-1656|Nova Phone 656|Mobile|20300
+1657|MOB-1657|Orbit Phone Case 657|Mobile|38900
+1658|MOB-1658|Zenith Charger 658|Mobile|23400
+1659|MOB-1659|Apex Earbuds 659|Mobile|4800
+1660|MOB-1660|Pak Screen Guard 660|Mobile|6600
+1661|COM-1661|Alpha Laptop 661|Computers|40800
+1662|COM-1662|Apex Mouse 662|Computers|12300
+1663|COM-1663|Zenith Keyboard 663|Computers|6000
+1664|COM-1664|Pak Laptop Bag 664|Computers|24600
+1665|COM-1665|Zenith USB Drive 665|Computers|42000
+1666|KIT-1666|Apex Kettle 666|Kitchen|14900
+1667|KIT-1667|Metro Toaster 667|Kitchen|20100
+1668|KIT-1668|Zenith Blender 668|Kitchen|25700
+1669|KIT-1669|Zenith Knife Set 669|Kitchen|18600
+1670|KIT-1670|Zenith Pan 670|Kitchen|37100
+1671|BOO-1671|Nova Novel 671|Books|16500
+1672|BOO-1672|Orbit Notebook 672|Books|4000
+1673|BOO-1673|Orbit Dictionary 673|Books|11400
+1674|BOO-1674|Pak Pen Set 674|Books|25800
+1675|BOO-1675|Zenith Bookmark 675|Books|1000
+1676|CLO-1676|Apex Shirt 676|Clothing|49100
+1677|CLO-1677|Nova Jeans 677|Clothing|29400
+1678|CLO-1678|Alpha Jacket 678|Clothing|31400
+1679|CLO-1679|Orbit Socks 679|Clothing|30700
+1680|CLO-1680|Pak Belt 680|Clothing|36000
+1681|SPO-1681|Apex Cricket Bat 681|Sports|36600
+1682|SPO-1682|Alpha Ball 682|Sports|39500
+1683|SPO-1683|Pak Gloves 683|Sports|9100
+1684|SPO-1684|Pak Pads 684|Sports|8900
+1685|SPO-1685|Metro Kit Bag 685|Sports|3400
+1686|BEA-1686|Nova Face Wash 686|Beauty|26500
+1687|BEA-1687|Pak Lotion 687|Beauty|35200
+1688|BEA-1688|Metro Sunscreen 688|Beauty|35900
+1689|BEA-1689|Alpha Shampoo 689|Beauty|5700
+1690|BEA-1690|Zenith Comb 690|Beauty|29700
+1691|TOY-1691|Apex Puzzle 691|Toys|28100
+1692|TOY-1692|Alpha Toy Car 692|Toys|5600
+1693|TOY-1693|Apex Blocks 693|Toys|27000
+1694|TOY-1694|Apex Doll 694|Toys|40600
+1695|TOY-1695|Pak Board Game 695|Toys|47600
+1696|GRO-1696|Nova Rice 696|Grocery|42500
+1697|GRO-1697|Apex Cooking Oil 697|Grocery|29900
+1698|GRO-1698|Orbit Tea 698|Grocery|5700
+1699|GRO-1699|Zenith Sugar 699|Grocery|28600
+1700|GRO-1700|Zenith Spices 700|Grocery|25500
+1701|ELE-1701|Alpha Television 701|Electronics|16200
+1702|ELE-1702|Apex Soundbar 702|Electronics|12900
+1703|ELE-1703|Alpha Remote 703|Electronics|20700
+1704|ELE-1704|Nova HDMI Cable 704|Electronics|22700
+1705|ELE-1705|Orbit Wall Mount 705|Electronics|44800
+1706|MOB-1706|Apex Phone 706|Mobile|41100
+1707|MOB-1707|Apex Phone Case 707|Mobile|45300
+1708|MOB-1708|Apex Charger 708|Mobile|2900
+1709|MOB-1709|Nova Earbuds 709|Mobile|33400
+1710|MOB-1710|Nova Screen Guard 710|Mobile|19700
+1711|COM-1711|Orbit Laptop 711|Computers|38900
+1712|COM-1712|Apex Mouse 712|Computers|9000
+1713|COM-1713|Nova Keyboard 713|Computers|27100
+1714|COM-1714|Prime Laptop Bag 714|Computers|15000
+1715|COM-1715|Zenith USB Drive 715|Computers|1400
+1716|KIT-1716|Nova Kettle 716|Kitchen|8700
+1717|KIT-1717|Prime Toaster 717|Kitchen|29200
+1718|KIT-1718|Metro Blender 718|Kitchen|27400
+1719|KIT-1719|Pak Knife Set 719|Kitchen|32200
+1720|KIT-1720|Zenith Pan 720|Kitchen|15200
+1721|BOO-1721|Zenith Novel 721|Books|46500
+1722|BOO-1722|Zenith Notebook 722|Books|1700
+1723|BOO-1723|Apex Dictionary 723|Books|14500
+1724|BOO-1724|Alpha Pen Set 724|Books|18300
+1725|BOO-1725|Nova Bookmark 725|Books|39700
+1726|CLO-1726|Apex Shirt 726|Clothing|35500
+1727|CLO-1727|Apex Jeans 727|Clothing|9300
+1728|CLO-1728|Apex Jacket 728|Clothing|21000
+1729|CLO-1729|Nova Socks 729|Clothing|28700
+1730|CLO-1730|Nova Belt 730|Clothing|15900
+1731|SPO-1731|Orbit Cricket Bat 731|Sports|20300
+1732|SPO-1732|Apex Ball 732|Sports|32200
+1733|SPO-1733|Metro Gloves 733|Sports|20900
+1734|SPO-1734|Apex Pads 734|Sports|5100
+1735|SPO-1735|Zenith Kit Bag 735|Sports|35400
+1736|BEA-1736|Orbit Face Wash 736|Beauty|22500
+1737|BEA-1737|Metro Lotion 737|Beauty|6900
+1738|BEA-1738|Prime Sunscreen 738|Beauty|42400
+1739|BEA-1739|Prime Shampoo 739|Beauty|15700
+1740|BEA-1740|Metro Comb 740|Beauty|41000
+1741|TOY-1741|Apex Puzzle 741|Toys|18500
+1742|TOY-1742|Prime Toy Car 742|Toys|44700
+1743|TOY-1743|Apex Blocks 743|Toys|44400
+1744|TOY-1744|Zenith Doll 744|Toys|7000
+1745|TOY-1745|Pak Board Game 745|Toys|3900
+1746|GRO-1746|Pak Rice 746|Grocery|18400
+1747|GRO-1747|Nova Cooking Oil 747|Grocery|39500
+1748|GRO-1748|Pak Tea 748|Grocery|7400
+1749|GRO-1749|Metro Sugar 749|Grocery|34900
+1750|GRO-1750|Alpha Spices 750|Grocery|7300
+1751|ELE-1751|Apex Television 751|Electronics|21500
+1752|ELE-1752|Metro Soundbar 752|Electronics|26700
+1753|ELE-1753|Alpha Remote 753|Electronics|23300
+1754|ELE-1754|Apex HDMI Cable 754|Electronics|6300
+1755|ELE-1755|Orbit Wall Mount 755|Electronics|23100
+1756|MOB-1756|Apex Phone 756|Mobile|5100
+1757|MOB-1757|Orbit Phone Case 757|Mobile|1600
+1758|MOB-1758|Alpha Charger 758|Mobile|15400
+1759|MOB-1759|Nova Earbuds 759|Mobile|44400
+1760|MOB-1760|Nova Screen Guard 760|Mobile|42200
+1761|COM-1761|Pak Laptop 761|Computers|2000
+1762|COM-1762|Alpha Mouse 762|Computers|30300
+1763|COM-1763|Zenith Keyboard 763|Computers|2200
+1764|COM-1764|Pak Laptop Bag 764|Computers|4000
+1765|COM-1765|Apex USB Drive 765|Computers|400
+1766|KIT-1766|Nova Kettle 766|Kitchen|2200
+1767|KIT-1767|Apex Toaster 767|Kitchen|18800
+1768|KIT-1768|Zenith Blender 768|Kitchen|34800
+1769|KIT-1769|Alpha Knife Set 769|Kitchen|35100
+1770|KIT-1770|Alpha Pan 770|Kitchen|28100
+1771|BOO-1771|Orbit Novel 771|Books|16100
+1772|BOO-1772|Pak Notebook 772|Books|3100
+1773|BOO-1773|Metro Dictionary 773|Books|40400
+1774|BOO-1774|Nova Pen Set 774|Books|17800
+1775|BOO-1775|Alpha Bookmark 775|Books|25700
+1776|CLO-1776|Metro Shirt 776|Clothing|13600
+1777|CLO-1777|Zenith Jeans 777|Clothing|26600
+1778|CLO-1778|Orbit Jacket 778|Clothing|21800
+1779|CLO-1779|Alpha Socks 779|Clothing|47100
+1780|CLO-1780|Prime Belt 780|Clothing|47900
+1781|SPO-1781|Pak Cricket Bat 781|Sports|38100
+1782|SPO-1782|Metro Ball 782|Sports|12200
+1783|SPO-1783|Nova Gloves 783|Sports|48000
+1784|SPO-1784|Alpha Pads 784|Sports|24400
+1785|SPO-1785|Prime Kit Bag 785|Sports|18600
+1786|BEA-1786|Pak Face Wash 786|Beauty|36700
+1787|BEA-1787|Orbit Lotion 787|Beauty|38800
+1788|BEA-1788|Nova Sunscreen 788|Beauty|34400
+1789|BEA-1789|Zenith Shampoo 789|Beauty|6500
+1790|BEA-1790|Zenith Comb 790|Beauty|36500
+1791|TOY-1791|Zenith Puzzle 791|Toys|9600
+1792|TOY-1792|Nova Toy Car 792|Toys|15100
+1793|TOY-1793|Pak Blocks 793|Toys|49200
+1794|TOY-1794|Apex Doll 794|Toys|34700
+1795|TOY-1795|Apex Board Game 795|Toys|31000
+1796|GRO-1796|Orbit Rice 796|Grocery|45100
+1797|GRO-1797|Apex Cooking Oil 797|Grocery|29500
+1798|GRO-1798|Orbit Tea 798|Grocery|28600
+1799|GRO-1799|Nova Sugar 799|Grocery|40600
+1800|GRO-1800|Apex Spices 800|Grocery|8800
+1801|ELE-1801|Pak Television 801|Electronics|27800
+1802|ELE-1802|Metro Soundbar 802|Electronics|9500
+1803|ELE-1803|Pak Remote 803|Electronics|5500
+1804|ELE-1804|Metro HDMI Cable 804|Electronics|8200
+1805|ELE-1805|Zenith Wall Mount 805|Electronics|34400
+1806|MOB-1806|Zenith Phone 806|Mobile|12600
+1807|MOB-1807|Pak Phone Case 807|Mobile|22700
+1808|MOB-1808|Apex Charger 808|Mobile|31800
+1809|MOB-1809|Pak Earbuds 809|Mobile|38300
+1810|MOB-1810|Metro Screen Guard 810|Mobile|45700
+1811|COM-1811|Metro Laptop 811|Computers|29800
+1812|COM-1812|Apex Mouse 812|Computers|18400
+1813|COM-1813|Pak Keyboard 813|Computers|22000
+1814|COM-1814|Orbit Laptop Bag 814|Computers|33200
+1815|COM-1815|Zenith USB Drive 815|Computers|25200
+1816|KIT-1816|Metro Kettle 816|Kitchen|48200
+1817|KIT-1817|Zenith Toaster 817|Kitchen|19800
+1818|KIT-1818|Prime Blender 818|Kitchen|38300
+1819|KIT-1819|Metro Knife Set 819|Kitchen|8700
+1820|KIT-1820|Apex Pan 820|Kitchen|31200
+1821|BOO-1821|Metro Novel 821|Books|12000
+1822|BOO-1822|Alpha Notebook 822|Books|30600
+1823|BOO-1823|Nova Dictionary 823|Books|2100
+1824|BOO-1824|Alpha Pen Set 824|Books|19700
+1825|BOO-1825|Nova Bookmark 825|Books|25600
+1826|CLO-1826|Orbit Shirt 826|Clothing|13500
+1827|CLO-1827|Pak Jeans 827|Clothing|34200
+1828|CLO-1828|Metro Jacket 828|Clothing|10400
+1829|CLO-1829|Apex Socks 829|Clothing|27500
+1830|CLO-1830|Alpha Belt 830|Clothing|23300
+1831|SPO-1831|Alpha Cricket Bat 831|Sports|33500
+1832|SPO-1832|Prime Ball 832|Sports|30300
+1833|SPO-1833|Apex Gloves 833|Sports|14100
+1834|SPO-1834|Zenith Pads 834|Sports|46000
+1835|SPO-1835|Metro Kit Bag 835|Sports|14400
+1836|BEA-1836|Apex Face Wash 836|Beauty|48500
+1837|BEA-1837|Pak Lotion 837|Beauty|5600
+1838|BEA-1838|Metro Sunscreen 838|Beauty|4200
+1839|BEA-1839|Prime Shampoo 839|Beauty|5200
+1840|BEA-1840|Metro Comb 840|Beauty|49400
+1841|TOY-1841|Nova Puzzle 841|Toys|21300
+1842|TOY-1842|Zenith Toy Car 842|Toys|49700
+1843|TOY-1843|Metro Blocks 843|Toys|43100
+1844|TOY-1844|Alpha Doll 844|Toys|2900
+1845|TOY-1845|Pak Board Game 845|Toys|49200
+1846|GRO-1846|Nova Rice 846|Grocery|19800
+1847|GRO-1847|Metro Cooking Oil 847|Grocery|22200
+1848|GRO-1848|Alpha Tea 848|Grocery|48000
+1849|GRO-1849|Nova Sugar 849|Grocery|45200
+1850|GRO-1850|Zenith Spices 850|Grocery|19600
+1851|ELE-1851|Alpha Television 851|Electronics|18600
+1852|ELE-1852|Alpha Soundbar 852|Electronics|48500
+1853|ELE-1853|Prime Remote 853|Electronics|27100
+1854|ELE-1854|Prime HDMI Cable 854|Electronics|43300
+1855|ELE-1855|Apex Wall Mount 855|Electronics|6700
+1856|MOB-1856|Alpha Phone 856|Mobile|21800
+1857|MOB-1857|Alpha Phone Case 857|Mobile|30300
+1858|MOB-1858|Metro Charger 858|Mobile|38700
+1859|MOB-1859|Pak Earbuds 859|Mobile|48400
+1860|MOB-1860|Orbit Screen Guard 860|Mobile|47700
+1861|COM-1861|Zenith Laptop 861|Computers|11600
+1862|COM-1862|Metro Mouse 862|Computers|38700
+1863|COM-1863|Metro Keyboard 863|Computers|45600
+1864|COM-1864|Metro Laptop Bag 864|Computers|1000
+1865|COM-1865|Pak USB Drive 865|Computers|12800
+1866|KIT-1866|Pak Kettle 866|Kitchen|47000
+1867|KIT-1867|Alpha Toaster 867|Kitchen|20600
+1868|KIT-1868|Prime Blender 868|Kitchen|21500
+1869|KIT-1869|Orbit Knife Set 869|Kitchen|27700
+1870|KIT-1870|Apex Pan 870|Kitchen|15400
+1871|BOO-1871|Orbit Novel 871|Books|2900
+1872|BOO-1872|Metro Notebook 872|Books|46500
+1873|BOO-1873|Prime Dictionary 873|Books|24200
+1874|BOO-1874|Apex Pen Set 874|Books|48100
+1875|BOO-1875|Apex Bookmark 875|Books|44200
+1876|CLO-1876|Apex Shirt 876|Clothing|29200
+1877|CLO-1877|Prime Jeans 877|Clothing|40400
+1878|CLO-1878|Prime Jacket 878|Clothing|8600
+1879|CLO-1879|Nova Socks 879|Clothing|40000
+1880|CLO-1880|Prime Belt 880|Clothing|40900
+1881|SPO-1881|Alpha Cricket Bat 881|Sports|21300
+1882|SPO-1882|Prime Ball 882|Sports|35600
+1883|SPO-1883|Alpha Gloves 883|Sports|17000
+1884|SPO-1884|Zenith Pads 884|Sports|47000
+1885|SPO-1885|Prime Kit Bag 885|Sports|38500
+1886|BEA-1886|Alpha Face Wash 886|Beauty|43900
+1887|BEA-1887|Metro Lotion 887|Beauty|37900
+1888|BEA-1888|Alpha Sunscreen 888|Beauty|49700
+1889|BEA-1889|Orbit Shampoo 889|Beauty|26200
+1890|BEA-1890|Nova Comb 890|Beauty|32400
+1891|TOY-1891|Apex Puzzle 891|Toys|41600
+1892|TOY-1892|Nova Toy Car 892|Toys|39000
+1893|TOY-1893|Pak Blocks 893|Toys|36500
+1894|TOY-1894|Alpha Doll 894|Toys|10900
+1895|TOY-1895|Orbit Board Game 895|Toys|36800
+1896|GRO-1896|Zenith Rice 896|Grocery|48200
+1897|GRO-1897|Alpha Cooking Oil 897|Grocery|34900
+1898|GRO-1898|Prime Tea 898|Grocery|37000
+1899|GRO-1899|Pak Sugar 899|Grocery|18300
+1900|GRO-1900|Apex Spices 900|Grocery|500
+1901|ELE-1901|Metro Television 901|Electronics|48700
+1902|ELE-1902|Nova Soundbar 902|Electronics|11500
+1903|ELE-1903|Orbit Remote 903|Electronics|47500
+1904|ELE-1904|Apex HDMI Cable 904|Electronics|48000
+1905|ELE-1905|Prime Wall Mount 905|Electronics|38800
+1906|MOB-1906|Alpha Phone 906|Mobile|9900
+1907|MOB-1907|Apex Phone Case 907|Mobile|34800
+1908|MOB-1908|Zenith Charger 908|Mobile|40800
+1909|MOB-1909|Alpha Earbuds 909|Mobile|33200
+1910|MOB-1910|Nova Screen Guard 910|Mobile|30700
+1911|COM-1911|Prime Laptop 911|Computers|41600
+1912|COM-1912|Orbit Mouse 912|Computers|45600
+1913|COM-1913|Metro Keyboard 913|Computers|36800
+1914|COM-1914|Alpha Laptop Bag 914|Computers|22000
+1915|COM-1915|Zenith USB Drive 915|Computers|35700
+1916|KIT-1916|Apex Kettle 916|Kitchen|45600
+1917|KIT-1917|Alpha Toaster 917|Kitchen|36600
+1918|KIT-1918|Orbit Blender 918|Kitchen|37200
+1919|KIT-1919|Prime Knife Set 919|Kitchen|35200
+1920|KIT-1920|Pak Pan 920|Kitchen|4100
+1921|BOO-1921|Pak Novel 921|Books|27700
+1922|BOO-1922|Orbit Notebook 922|Books|33900
+1923|BOO-1923|Nova Dictionary 923|Books|43800
+1924|BOO-1924|Nova Pen Set 924|Books|6600
+1925|BOO-1925|Metro Bookmark 925|Books|34500
+1926|CLO-1926|Prime Shirt 926|Clothing|20300
+1927|CLO-1927|Orbit Jeans 927|Clothing|15600
+1928|CLO-1928|Zenith Jacket 928|Clothing|40600
+1929|CLO-1929|Pak Socks 929|Clothing|35400
+1930|CLO-1930|Metro Belt 930|Clothing|48400
+1931|SPO-1931|Prime Cricket Bat 931|Sports|44500
+1932|SPO-1932|Nova Ball 932|Sports|36400
+1933|SPO-1933|Nova Gloves 933|Sports|30400
+1934|SPO-1934|Prime Pads 934|Sports|29600
+1935|SPO-1935|Metro Kit Bag 935|Sports|27100
+1936|BEA-1936|Pak Face Wash 936|Beauty|44700
+1937|BEA-1937|Orbit Lotion 937|Beauty|49900
+1938|BEA-1938|Orbit Sunscreen 938|Beauty|49000
+1939|BEA-1939|Nova Shampoo 939|Beauty|23600
+1940|BEA-1940|Metro Comb 940|Beauty|6900
+1941|TOY-1941|Orbit Puzzle 941|Toys|46500
+1942|TOY-1942|Metro Toy Car 942|Toys|10600
+1943|TOY-1943|Metro Blocks 943|Toys|37100
+1944|TOY-1944|Metro Doll 944|Toys|14600
+1945|TOY-1945|Nova Board Game 945|Toys|47600
+1946|GRO-1946|Pak Rice 946|Grocery|34400
+1947|GRO-1947|Metro Cooking Oil 947|Grocery|23400
+1948|GRO-1948|Zenith Tea 948|Grocery|43500
+1949|GRO-1949|Metro Sugar 949|Grocery|12000
+1950|GRO-1950|Pak Spices 950|Grocery|45800
+1951|ELE-1951|Metro Television 951|Electronics|37000
+1952|ELE-1952|Pak Soundbar 952|Electronics|47300
+1953|ELE-1953|Metro Remote 953|Electronics|7900
+1954|ELE-1954|Pak HDMI Cable 954|Electronics|15100
+1955|ELE-1955|Nova Wall Mount 955|Electronics|13000
+1956|MOB-1956|Metro Phone 956|Mobile|17400
+1957|MOB-1957|Metro Phone Case 957|Mobile|32800
+1958|MOB-1958|Apex Charger 958|Mobile|3000
+1959|MOB-1959|Prime Earbuds 959|Mobile|46700
+1960|MOB-1960|Metro Screen Guard 960|Mobile|23500
+1961|COM-1961|Orbit Laptop 961|Computers|18100
+1962|COM-1962|Orbit Mouse 962|Computers|25900
+1963|COM-1963|Prime Keyboard 963|Computers|35000
+1964|COM-1964|Pak Laptop Bag 964|Computers|1000
+1965|COM-1965|Zenith USB Drive 965|Computers|1200
+1966|KIT-1966|Orbit Kettle 966|Kitchen|15900
+1967|KIT-1967|Orbit Toaster 967|Kitchen|47900
+1968|KIT-1968|Alpha Blender 968|Kitchen|300
+1969|KIT-1969|Pak Knife Set 969|Kitchen|41000
+1970|KIT-1970|Orbit Pan 970|Kitchen|23900
+1971|BOO-1971|Zenith Novel 971|Books|26200
+1972|BOO-1972|Prime Notebook 972|Books|5600
+1973|BOO-1973|Apex Dictionary 973|Books|35000
+1974|BOO-1974|Pak Pen Set 974|Books|44900
+1975|BOO-1975|Nova Bookmark 975|Books|36900
+1976|CLO-1976|Metro Shirt 976|Clothing|8600
+1977|CLO-1977|Nova Jeans 977|Clothing|15800
+1978|CLO-1978|Apex Jacket 978|Clothing|31700
+1979|CLO-1979|Orbit Socks 979|Clothing|42300
+1980|CLO-1980|Metro Belt 980|Clothing|37600
+1981|SPO-1981|Alpha Cricket Bat 981|Sports|34100
+1982|SPO-1982|Prime Ball 982|Sports|29500
+1983|SPO-1983|Metro Gloves 983|Sports|22100
+1984|SPO-1984|Prime Pads 984|Sports|9700
+1985|SPO-1985|Apex Kit Bag 985|Sports|12300
+1986|BEA-1986|Apex Face Wash 986|Beauty|5300
+1987|BEA-1987|Prime Lotion 987|Beauty|41000
+1988|BEA-1988|Metro Sunscreen 988|Beauty|29700
+1989|BEA-1989|Metro Shampoo 989|Beauty|32100
+1990|BEA-1990|Nova Comb 990|Beauty|44500
+1991|TOY-1991|Alpha Puzzle 991|Toys|41400
+1992|TOY-1992|Pak Toy Car 992|Toys|48100
+1993|TOY-1993|Metro Blocks 993|Toys|38300
+1994|TOY-1994|Zenith Doll 994|Toys|13000
+1995|TOY-1995|Orbit Board Game 995|Toys|28200
+1996|GRO-1996|Pak Rice 996|Grocery|36100
+1997|GRO-1997|Apex Cooking Oil 997|Grocery|9400
+1998|GRO-1998|Nova Tea 998|Grocery|31600
+1999|GRO-1999|Pak Sugar 999|Grocery|30200
+2000|GRO-2000|Metro Spices 1000|Grocery|24300
